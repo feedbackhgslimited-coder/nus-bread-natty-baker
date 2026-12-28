@@ -4,27 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NUS Bread by Natty Baker | Fresh Bromate-Free Bread & Pastries at Unity Estate, Gideon Bus Stop</title>
-  <meta name="description" content="Freshly baked 100% bromate-free bread loaves, doughnuts, egg rolls, fish pies, and meat pies at Number 27, Unity Estate, Gideon Bus Stop. Select your items, calculate your total, and order directly via WhatsApp." />
+  <meta name="description" content="Freshly baked 100% bromate-free bread loaves, doughnuts, egg rolls, fish pies, and meat pies at Number 27, Unity Estate, Gideon Bus Stop. Select your items, see your total, and order directly on WhatsApp." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --espresso: #23140c;
-      --espresso-soft: #3a2316;
-      --crust: #c87d28;
-      --crust-dark: #a66217;
-      --cream: #fcf8f3;
-      --cream-alt: #f4ece1;
-      --card: #ffffff;
-      --text-main: #23140c;
-      --text-muted: #655246;
-      --green-safe: #15803d;
+      --bg-page: #ffffff;
+      --bg-warm: #fffdf7;
+      --bg-sun: #fff7e6;
+      --amber: #f59e0b;
+      --amber-vibrant: #ff9f1c;
+      --amber-deep: #d97706;
+      --ink: #1e1b18;
+      --text-muted: #524a42;
       --green-wa: #16a34a;
-      --green-wa-dark: #15803d;
-      --border: #e6d8c8;
-      --shadow: 0 14px 34px rgba(35, 20, 12, 0.08);
-      --radius: 16px;
+      --green-wa-hover: #15803d;
+      --green-badge: #dcfce7;
+      --green-text: #15803d;
+      --border: #f3e5cf;
+      --shadow-sm: 0 8px 22px rgba(245, 158, 11, 0.08);
+      --shadow-md: 0 18px 40px rgba(30, 27, 24, 0.08);
+      --radius: 20px;
     }
 
     * {
@@ -39,40 +40,41 @@
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--cream);
-      color: var(--text-main);
+      background-color: var(--bg-page);
+      color: var(--ink);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: 84px;
+      padding-bottom: 88px;
     }
 
-    h1, h2, h3, .brand-font {
-      font-family: 'Playfair Display', Georgia, serif;
-      line-height: 1.2;
+    h1, h2, h3, .display-font {
+      font-family: 'Fraunces', Georgia, serif;
+      line-height: 1.16;
+      letter-spacing: -0.015em;
     }
 
     .container {
       width: 100%;
-      max-width: 1160px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
-    /* Header / Nav */
+    /* Crisp White Header */
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(252, 248, 243, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid var(--border);
     }
 
     .nav-wrap {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 76px;
+      height: 78px;
       gap: 16px;
     }
 
@@ -81,37 +83,37 @@
       align-items: center;
       gap: 12px;
       text-decoration: none;
-      color: var(--espresso);
+      color: var(--ink);
     }
 
-    .brand-badge {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--espresso), var(--crust-dark));
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #ffb703, #fb8500);
       color: #fff;
       display: grid;
       place-items: center;
-      font-family: 'Playfair Display', serif;
+      font-family: 'Fraunces', serif;
       font-weight: 800;
-      font-size: 1.2rem;
-      letter-spacing: 0.5px;
+      font-size: 1.25rem;
+      box-shadow: 0 8px 18px rgba(251, 133, 0, 0.32);
       flex-shrink: 0;
     }
 
     .brand-text strong {
       display: block;
-      font-family: 'Playfair Display', serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--espresso);
+      font-family: 'Fraunces', serif;
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--ink);
     }
 
     .brand-text span {
       display: block;
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--crust-dark);
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--amber-deep);
       text-transform: uppercase;
       letter-spacing: 0.08em;
     }
@@ -119,52 +121,46 @@
     nav {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 28px;
     }
 
     nav a {
       text-decoration: none;
-      color: var(--text-main);
-      font-weight: 600;
-      font-size: 0.92rem;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.93rem;
       transition: color 0.2s;
     }
 
     nav a:hover {
-      color: var(--crust-dark);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
+      color: var(--amber-deep);
     }
 
     .cart-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: var(--espresso);
-      color: #fff;
-      padding: 10px 16px;
+      background: #fff8eb;
+      color: var(--ink);
+      border: 2px solid #ffd166;
+      padding: 10px 18px;
       border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.88rem;
-      border: none;
-      cursor: pointer;
-      transition: background 0.2s;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: all 0.2s;
     }
 
     .cart-pill:hover {
-      background: var(--crust-dark);
+      background: #ffefc9;
     }
 
     .cart-count {
-      background: var(--crust);
+      background: #fb8500;
       color: #fff;
       font-size: 0.78rem;
       font-weight: 800;
-      padding: 2px 8px;
+      padding: 2px 9px;
       border-radius: 999px;
     }
 
@@ -173,14 +169,14 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 22px;
+      padding: 14px 26px;
       border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.92rem;
+      font-weight: 800;
+      font-size: 0.95rem;
       text-decoration: none;
       border: none;
       cursor: pointer;
-      transition: transform 0.18s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      transition: transform 0.18s ease, box-shadow 0.2s ease, background 0.2s ease;
     }
 
     .btn:hover {
@@ -188,46 +184,46 @@
     }
 
     .btn-primary {
-      background: var(--crust);
+      background: linear-gradient(135deg, #ffb703, #fb8500);
       color: #fff;
-      box-shadow: 0 8px 20px rgba(200, 125, 40, 0.28);
+      box-shadow: 0 10px 24px rgba(251, 133, 0, 0.34);
     }
 
     .btn-primary:hover {
-      background: var(--crust-dark);
+      background: linear-gradient(135deg, #fb8500, #e07000);
     }
 
     .btn-wa {
-      background: var(--green-wa);
+      background: linear-gradient(135deg, #22c55e, #16a34a);
       color: #fff;
-      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.26);
+      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.28);
     }
 
     .btn-wa:hover {
-      background: var(--green-wa-dark);
+      background: linear-gradient(135deg, #16a34a, #15803d);
     }
 
     .btn-outline {
-      background: transparent;
-      color: var(--espresso);
-      border: 1.5px solid var(--espresso);
+      background: #ffffff;
+      color: var(--ink);
+      border: 2px solid #ffd166;
     }
 
     .btn-outline:hover {
-      background: var(--espresso);
-      color: #fff;
+      background: #fff8eb;
     }
 
-    /* Hero */
+    /* Ultra-Bright Sunlit Hero */
     .hero {
-      padding: 52px 0 64px;
-      background: radial-gradient(circle at top right, #f3e4d0 0%, var(--cream) 58%);
+      padding: 60px 0 70px;
+      background: radial-gradient(circle at 85% 15%, #fff0c2 0%, #fffaf0 48%, #ffffff 100%);
+      border-bottom: 1.5px solid var(--border);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 42px;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 44px;
       align-items: center;
     }
 
@@ -235,105 +231,112 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: #e7f6ec;
-      color: var(--green-safe);
-      border: 1px solid #bce3c8;
-      padding: 6px 14px;
+      background: var(--green-badge);
+      color: var(--green-text);
+      border: 1px solid #86efac;
+      padding: 7px 16px;
       border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 700;
+      font-size: 0.83rem;
+      font-weight: 800;
       margin-bottom: 18px;
     }
 
     .hero h1 {
-      font-size: clamp(2.15rem, 4.2vw, 3.35rem);
+      font-size: clamp(2.25rem, 4.4vw, 3.55rem);
       font-weight: 800;
-      color: var(--espresso);
+      color: var(--ink);
       margin-bottom: 18px;
     }
 
-    .hero h1 em {
-      color: var(--crust-dark);
-      font-style: italic;
+    .hero h1 span {
+      color: #fb8500;
     }
 
     .hero p {
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       color: var(--text-muted);
-      margin-bottom: 26px;
-      max-width: 540px;
+      margin-bottom: 28px;
+      max-width: 545px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
-      margin-bottom: 28px;
+      margin-bottom: 30px;
     }
 
     .hero-stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
+      gap: 14px;
     }
 
-    .stat strong {
+    .stat-card {
+      background: #ffffff;
+      padding: 15px 16px;
+      border-radius: 16px;
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stat-card strong {
       display: block;
-      font-family: 'Playfair Display', serif;
-      font-size: 1.32rem;
-      color: var(--espresso);
+      font-family: 'Fraunces', serif;
+      font-size: 1.25rem;
+      color: #fb8500;
     }
 
-    .stat span {
-      font-size: 0.82rem;
+    .stat-card span {
+      font-size: 0.8rem;
       color: var(--text-muted);
-      font-weight: 500;
+      font-weight: 600;
     }
 
     .hero-showcase {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 14px;
+      gap: 16px;
     }
 
     .showcase-main {
       grid-column: 1 / -1;
-      border-radius: 20px;
+      border-radius: 22px;
       overflow: hidden;
-      box-shadow: var(--shadow);
-      border: 4px solid #fff;
-      background: #fff;
+      box-shadow: var(--shadow-md);
+      border: 5px solid #ffffff;
+      background: #ffffff;
     }
 
     .showcase-main img {
       width: 100%;
-      height: 260px;
+      height: 270px;
       object-fit: cover;
       display: block;
+      filter: brightness(1.04) saturate(1.08);
     }
 
     .showcase-sub {
-      border-radius: 16px;
+      border-radius: 18px;
       overflow: hidden;
-      box-shadow: var(--shadow);
-      border: 3px solid #fff;
-      background: #fff;
+      box-shadow: var(--shadow-md);
+      border: 4px solid #ffffff;
+      background: #ffffff;
     }
 
     .showcase-sub img {
       width: 100%;
-      height: 150px;
+      height: 155px;
       object-fit: cover;
       display: block;
+      filter: brightness(1.04) saturate(1.08);
     }
 
-    /* Trust Bar */
+    /* Bright Sun-Gold Step Strip */
     .trust-strip {
-      background: var(--espresso);
-      color: #fcf8f3;
-      padding: 20px 0;
+      background: linear-gradient(90deg, #ffb703, #fb8500);
+      color: #ffffff;
+      padding: 22px 0;
     }
 
     .trust-grid {
@@ -345,46 +348,50 @@
 
     .trust-item strong {
       display: block;
-      color: #f3b868;
-      font-size: 0.96rem;
+      font-size: 1rem;
+      font-weight: 800;
       margin-bottom: 2px;
     }
 
     .trust-item span {
-      font-size: 0.82rem;
-      color: #dfd3c7;
+      font-size: 0.83rem;
+      color: rgba(255, 255, 255, 0.95);
+      font-weight: 500;
     }
 
-    /* Menu & Interactive Cart */
+    /* Menu Section */
     section {
-      padding: 68px 0;
+      padding: 72px 0;
     }
 
     .section-head {
       text-align: center;
       max-width: 680px;
-      margin: 0 auto 32px;
+      margin: 0 auto 34px;
     }
 
     .section-tag {
       display: inline-block;
-      color: var(--crust-dark);
-      font-weight: 700;
-      font-size: 0.8rem;
+      background: #fff3d6;
+      color: #d97706;
+      padding: 6px 15px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 8px;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
     }
 
     .section-head h2 {
-      font-size: clamp(1.85rem, 3.2vw, 2.5rem);
-      color: var(--espresso);
+      font-size: clamp(1.95rem, 3.3vw, 2.6rem);
+      color: var(--ink);
       margin-bottom: 10px;
     }
 
     .section-head p {
       color: var(--text-muted);
-      font-size: 0.98rem;
+      font-size: 0.99rem;
     }
 
     .filter-tabs {
@@ -392,48 +399,54 @@
       justify-content: center;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 32px;
+      margin-bottom: 34px;
     }
 
     .tab-btn {
-      padding: 9px 20px;
+      padding: 10px 22px;
       border-radius: 999px;
-      border: 1.5px solid var(--border);
-      background: #fff;
-      color: var(--espresso);
-      font-weight: 700;
-      font-size: 0.88rem;
+      border: 2px solid var(--border);
+      background: #ffffff;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.9rem;
       cursor: pointer;
       transition: all 0.2s;
     }
 
     .tab-btn.active,
     .tab-btn:hover {
-      background: var(--espresso);
-      color: #fff;
-      border-color: var(--espresso);
+      background: #fb8500;
+      color: #ffffff;
+      border-color: #fb8500;
+      box-shadow: 0 8px 18px rgba(251, 133, 0, 0.25);
     }
 
     .menu-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
       gap: 24px;
     }
 
     .product-card {
-      background: var(--card);
+      background: #ffffff;
       border-radius: var(--radius);
       overflow: hidden;
       border: 1.5px solid var(--border);
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
     }
 
     .product-card.selected {
       border-color: var(--green-wa);
-      box-shadow: 0 14px 34px rgba(22, 163, 74, 0.14);
+      box-shadow: 0 14px 34px rgba(22, 163, 74, 0.16);
     }
 
     .product-card.hidden {
@@ -442,8 +455,8 @@
 
     .product-img-wrap {
       position: relative;
-      height: 200px;
-      background: #f5ece0;
+      height: 215px;
+      background: #fff9ee;
       overflow: hidden;
     }
 
@@ -452,6 +465,7 @@
       height: 100%;
       object-fit: cover;
       display: block;
+      filter: brightness(1.05) contrast(1.02) saturate(1.08);
     }
 
     .qty-badge {
@@ -459,12 +473,12 @@
       top: 12px;
       right: 12px;
       background: var(--green-wa);
-      color: #fff;
+      color: #ffffff;
       font-weight: 800;
       font-size: 0.8rem;
-      padding: 4px 11px;
+      padding: 5px 12px;
       border-radius: 999px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
       display: none;
     }
 
@@ -473,7 +487,7 @@
     }
 
     .product-body {
-      padding: 18px 20px 20px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -488,24 +502,24 @@
     }
 
     .product-top h3 {
-      font-size: 1.18rem;
-      color: var(--espresso);
+      font-size: 1.22rem;
+      color: var(--ink);
     }
 
     .price-tag {
       font-weight: 800;
-      font-size: 1.02rem;
-      color: var(--crust-dark);
-      background: #fdf3e6;
-      padding: 4px 10px;
-      border-radius: 8px;
+      font-size: 1.05rem;
+      color: #d97706;
+      background: #fff5db;
+      padding: 4px 12px;
+      border-radius: 10px;
       white-space: nowrap;
     }
 
     .product-body p {
-      font-size: 0.87rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
       flex: 1;
     }
 
@@ -514,21 +528,21 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: var(--cream-alt);
-      border: 1.5px solid var(--border);
-      border-radius: 12px;
+      background: #fffaf0;
+      border: 1.5px solid #ffe0a3;
+      border-radius: 14px;
       padding: 5px;
       gap: 8px;
     }
 
     .qty-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 9px;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
       border: none;
-      background: var(--espresso);
-      color: #fff;
-      font-size: 1.25rem;
+      background: #fb8500;
+      color: #ffffff;
+      font-size: 1.3rem;
       font-weight: 800;
       cursor: pointer;
       display: grid;
@@ -538,17 +552,17 @@
     }
 
     .qty-btn:hover {
-      background: var(--crust-dark);
+      background: #e07000;
     }
 
     .qty-btn.minus {
-      background: #fff;
-      color: var(--espresso);
-      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink);
+      border: 1.5px solid var(--border);
     }
 
     .qty-btn.minus:hover {
-      background: #f3e4d0;
+      background: #fff3d6;
     }
 
     .qty-display {
@@ -558,21 +572,23 @@
 
     .qty-display strong {
       display: block;
-      font-size: 1rem;
-      color: var(--espresso);
+      font-size: 1.05rem;
+      color: var(--ink);
       line-height: 1.1;
     }
 
     .qty-display span {
       display: block;
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       font-weight: 700;
-      color: var(--crust-dark);
+      color: #d97706;
     }
 
-    /* Order Summary & Checkout Section */
+    /* Bright Order Basket & Checkout Section */
     .checkout-section {
-      background: var(--cream-alt);
+      background: linear-gradient(180deg, #fffaf0 0%, #fff5e1 100%);
+      border-top: 1.5px solid var(--border);
+      border-bottom: 1.5px solid var(--border);
     }
 
     .checkout-grid {
@@ -584,11 +600,11 @@
 
     .summary-card,
     .customer-card {
-      background: #fff;
-      padding: 28px;
-      border-radius: 20px;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 22px;
       border: 1.5px solid var(--border);
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-md);
     }
 
     .summary-header {
@@ -602,11 +618,12 @@
     }
 
     .summary-header h3 {
-      font-size: 1.45rem;
+      font-size: 1.48rem;
+      color: var(--ink);
     }
 
     .clear-btn {
-      background: transparent;
+      background: #fff8eb;
       border: 1px solid var(--border);
       color: var(--text-muted);
       font-size: 0.8rem;
@@ -617,7 +634,7 @@
     }
 
     .clear-btn:hover {
-      color: #b91c1c;
+      color: #dc2626;
       border-color: #fca5a5;
     }
 
@@ -630,11 +647,11 @@
     .basket-empty {
       text-align: center;
       padding: 28px 16px;
-      background: var(--cream);
-      border-radius: 12px;
-      border: 1px dashed var(--border);
+      background: #fffcf5;
+      border-radius: 14px;
+      border: 1.5px dashed #ffd166;
       color: var(--text-muted);
-      font-size: 0.92rem;
+      font-size: 0.94rem;
     }
 
     .basket-row {
@@ -643,15 +660,15 @@
       justify-content: space-between;
       gap: 12px;
       padding: 12px 14px;
-      background: var(--cream);
+      background: #fffaf0;
       border-radius: 12px;
       border: 1px solid var(--border);
     }
 
     .basket-row-info strong {
       display: block;
-      font-size: 0.95rem;
-      color: var(--espresso);
+      font-size: 0.96rem;
+      color: var(--ink);
     }
 
     .basket-row-info span {
@@ -667,9 +684,9 @@
 
     .basket-row-total {
       font-weight: 800;
-      font-size: 0.96rem;
-      color: var(--espresso);
-      min-width: 72px;
+      font-size: 0.98rem;
+      color: var(--ink);
+      min-width: 74px;
       text-align: right;
     }
 
@@ -680,19 +697,20 @@
     }
 
     .mini-btn {
-      width: 26px;
-      height: 26px;
-      border-radius: 6px;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
       border: 1px solid var(--border);
-      background: #fff;
+      background: #ffffff;
       font-weight: 800;
       cursor: pointer;
-      color: var(--espresso);
+      color: var(--ink);
     }
 
     .mini-btn:hover {
-      background: var(--espresso);
-      color: #fff;
+      background: #fb8500;
+      color: #ffffff;
+      border-color: #fb8500;
     }
 
     .totals-box {
@@ -705,36 +723,37 @@
     .total-line {
       display: flex;
       justify-content: space-between;
-      font-size: 0.94rem;
+      font-size: 0.95rem;
       color: var(--text-muted);
     }
 
     .total-line.grand {
-      font-size: 1.25rem;
+      font-size: 1.3rem;
       font-weight: 800;
-      color: var(--espresso);
-      padding-top: 8px;
+      color: var(--ink);
+      padding-top: 10px;
       border-top: 1px dashed var(--border);
     }
 
     .total-line.grand span:last-child {
-      color: var(--green-safe);
+      color: var(--green-wa);
     }
 
     .payment-note {
       margin-top: 14px;
-      padding: 12px 14px;
-      background: #fdf6ec;
-      border-left: 4px solid var(--crust);
-      border-radius: 8px;
-      font-size: 0.84rem;
-      color: var(--espresso-soft);
+      padding: 13px 15px;
+      background: #fff7e6;
+      border-left: 4px solid #fb8500;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      color: var(--ink);
     }
 
     /* Customer Details Form */
     .customer-card h3 {
-      font-size: 1.45rem;
+      font-size: 1.48rem;
       margin-bottom: 6px;
+      color: var(--ink);
     }
 
     .customer-card > p {
@@ -756,34 +775,34 @@
 
     label {
       display: block;
-      font-size: 0.82rem;
+      font-size: 0.83rem;
       font-weight: 700;
       margin-bottom: 5px;
-      color: var(--espresso);
+      color: var(--ink);
     }
 
     input, select, textarea {
       width: 100%;
-      padding: 11px 14px;
-      border-radius: 10px;
+      padding: 12px 14px;
+      border-radius: 11px;
       border: 1.5px solid var(--border);
       font-family: inherit;
-      font-size: 0.92rem;
-      color: var(--espresso);
-      background: var(--cream);
+      font-size: 0.93rem;
+      color: var(--ink);
+      background: #fffcf7;
     }
 
     input:focus, select:focus, textarea:focus {
       outline: none;
-      border-color: var(--crust);
-      background: #fff;
+      border-color: #fb8500;
+      background: #ffffff;
     }
 
     .checkout-btn-full {
       width: 100%;
-      padding: 15px 22px;
-      font-size: 1rem;
-      border-radius: 12px;
+      padding: 16px 22px;
+      font-size: 1.02rem;
+      border-radius: 14px;
       margin-top: 4px;
     }
 
@@ -795,38 +814,39 @@
     }
 
     .review-card {
-      background: #fff;
-      padding: 24px;
+      background: #ffffff;
+      padding: 26px;
       border-radius: var(--radius);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      border: 1.5px solid var(--border);
+      box-shadow: var(--shadow-sm);
     }
 
     .stars {
-      color: #d97706;
-      font-size: 1.05rem;
+      color: #ffb703;
+      font-size: 1.15rem;
       letter-spacing: 2px;
       margin-bottom: 10px;
     }
 
     .review-card p {
-      font-size: 0.94rem;
-      color: var(--text-main);
+      font-size: 0.95rem;
+      color: var(--ink);
       font-style: italic;
       margin-bottom: 14px;
     }
 
     .reviewer {
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--crust-dark);
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #d97706;
     }
 
-    /* Footer */
+    /* Bright Warm Footer */
     footer {
-      background: var(--espresso);
-      color: #e8ddd1;
+      background: #fff7e6;
+      color: var(--ink);
       padding: 54px 0 28px;
+      border-top: 1.5px solid var(--border);
     }
 
     .footer-grid {
@@ -834,24 +854,24 @@
       grid-template-columns: 1.3fr 1fr 1fr;
       gap: 32px;
       padding-bottom: 34px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid #f0dec2;
     }
 
     .footer-brand h3 {
-      color: #fff;
-      font-size: 1.4rem;
+      color: var(--ink);
+      font-size: 1.42rem;
       margin-bottom: 10px;
     }
 
     .footer-brand p {
-      font-size: 0.9rem;
-      color: #cbbba9;
+      font-size: 0.92rem;
+      color: var(--text-muted);
       max-width: 340px;
     }
 
     footer h4 {
-      color: #f3b868;
-      font-size: 0.95rem;
+      color: #d97706;
+      font-size: 0.9rem;
       margin-bottom: 12px;
       text-transform: uppercase;
       letter-spacing: 0.06em;
@@ -861,16 +881,17 @@
       list-style: none;
       display: grid;
       gap: 8px;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
     }
 
     footer a {
-      color: #e8ddd1;
+      color: var(--ink);
       text-decoration: none;
+      font-weight: 600;
     }
 
     footer a:hover {
-      color: #f3b868;
+      color: #fb8500;
     }
 
     .footer-bottom {
@@ -879,22 +900,22 @@
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 12px;
-      font-size: 0.84rem;
-      color: #b7a593;
+      font-size: 0.85rem;
+      color: var(--text-muted);
     }
 
-    /* Sticky Bottom Order Bar */
+    /* Bright Sticky Bottom Order Bar */
     .sticky-checkout-bar {
       position: fixed;
       left: 0;
       right: 0;
       bottom: 0;
       z-index: 999;
-      background: var(--espresso);
-      color: #fff;
-      border-top: 2px solid var(--crust);
+      background: #ffffff;
+      color: var(--ink);
+      border-top: 2.5px solid #fb8500;
       padding: 12px 20px;
-      box-shadow: 0 -10px 28px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 -10px 30px rgba(30, 27, 24, 0.12);
       transform: translateY(100%);
       transition: transform 0.25s ease;
     }
@@ -904,7 +925,7 @@
     }
 
     .sticky-bar-inner {
-      max-width: 1160px;
+      max-width: 1180px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -920,13 +941,14 @@
     }
 
     .sticky-summary strong {
-      font-size: 1.1rem;
-      color: #f3b868;
+      font-size: 1.18rem;
+      color: var(--green-wa);
     }
 
     .sticky-summary span {
-      font-size: 0.88rem;
-      color: #e8ddd1;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--ink);
     }
 
     .sticky-btns {
@@ -966,11 +988,11 @@
 </head>
 <body>
 
-  <!-- Header -->
+  <!-- Crisp White Header -->
   <header>
     <div class="container nav-wrap">
       <a href="#top" class="brand">
-        <div class="brand-badge">NB</div>
+        <div class="brand-mark">NB</div>
         <div class="brand-text">
           <strong>NUS Bread</strong>
           <span>By Natty Baker</span>
@@ -985,19 +1007,19 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#checkout" class="cart-pill" style="text-decoration:none;">
+        <a href="#checkout" class="cart-pill">
           🧺 Basket <span class="cart-count" id="navCartCount">0</span>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Ultra-Bright Sunlit Hero Section -->
   <section class="hero" id="top">
     <div class="container hero-grid">
       <div>
         <div class="pill-badge">✓ 100% Bromate-Free • Baked Fresh Daily at Unity Estate</div>
-        <h1>Soft, Golden <em>Freshly Baked</em> Bread &amp; Pastries Made With Love.</h1>
+        <h1>Soft, Golden <span>Freshly Baked</span> Bread &amp; Pastries Made With Love.</h1>
         <p>
           Pick the exact loaves and snacks you want below, see your total amount automatically calculated, and send your complete order straight to our WhatsApp at <strong>Number 27, Unity Estate, Gideon Bus Stop</strong> for fast payment &amp; delivery.
         </p>
@@ -1008,15 +1030,15 @@
         </div>
 
         <div class="hero-stats">
-          <div class="stat">
+          <div class="stat-card">
             <strong>100% Safe</strong>
             <span>Zero Potassium Bromate</span>
           </div>
-          <div class="stat">
+          <div class="stat-card">
             <strong>₦400 – ₦1,500</strong>
             <span>Transparent Unit Prices</span>
           </div>
-          <div class="stat">
+          <div class="stat-card">
             <strong>Gideon Bus Stop</strong>
             <span>Pickup &amp; Local Delivery</span>
           </div>
@@ -1028,16 +1050,16 @@
           <img src="1000.png" alt="Freshly baked golden bromate-free bread loaves at NUS Bread by Natty Baker" />
         </div>
         <div class="showcase-sub">
-          <img src="doughnut%20400.png" alt="Fresh sugar-dusted doughnuts" />
+          <img src="doughnut 400.png" alt="Fresh sugar-dusted doughnuts" />
         </div>
         <div class="showcase-sub">
-          <img src="meat%20pie.png" alt="Golden flaky meat pies" />
+          <img src="meat pie.png" alt="Golden flaky meat pies" />
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Trust Bar -->
+  <!-- Bright Sun-Gold Highlight Strip -->
   <div class="trust-strip">
     <div class="container trust-grid">
       <div class="trust-item">
@@ -1065,17 +1087,199 @@
       <div class="section-head">
         <span class="section-tag">Step 1: Pick Your Items</span>
         <h2>Select Your Bread &amp; Pastries</h2>
-        <p>Tap <strong>+</strong> to add the exact quantity of each item you want. Your order total updates automatically.</p>
+        <p>Tap <strong>+</strong> on any bread or snack below to select the exact quantity you want. Your order total calculates automatically.</p>
       </div>
 
       <div class="filter-tabs">
-        <button class="tab-btn active" data-filter="all">All Items (8)</button>
-        <button class="tab-btn" data-filter="bread">Fresh Bread Loaves (4)</button>
-        <button class="tab-btn" data-filter="snack">Pastries &amp; Snacks (4)</button>
+        <button type="button" class="tab-btn active" data-filter="all">All Items (8)</button>
+        <button type="button" class="tab-btn" data-filter="bread">Fresh Bread Loaves (4)</button>
+        <button type="button" class="tab-btn" data-filter="snack">Pastries &amp; Snacks (4)</button>
       </div>
 
       <div class="menu-grid" id="productGrid">
-        <!-- Rendered dynamically by JS so quantities stay synced -->
+        <!-- 1. Jumbo Loaf -->
+        <article class="product-card" id="card-jumbo" data-category="bread">
+          <div class="product-img-wrap">
+            <img src="Jumbo Loaf 1500.jpg" alt="Jumbo Loaf 100% Bromate-Free Bread" />
+            <span class="qty-badge" id="badge-jumbo">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Jumbo Loaf</h3>
+              <span class="price-tag">₦1,500</span>
+            </div>
+            <p>Extra-large, ultra-soft 100% bromate-free family loaf baked golden brown for lasting freshness.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('jumbo', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-jumbo">0</strong>
+                <span id="sub-jumbo">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('jumbo', 1)">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Family Loaf -->
+        <article class="product-card" id="card-family" data-category="bread">
+          <div class="product-img-wrap">
+            <img src="1000.png" alt="Family Loaf Fresh Bread" />
+            <span class="qty-badge" id="badge-family">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Family Loaf</h3>
+              <span class="price-tag">₦1,000</span>
+            </div>
+            <p>Rich, fluffy, and satisfying daily table loaf—100% safe and bromate-free for breakfast and tea time.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('family', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-family">0</strong>
+                <span id="sub-family">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('family', 1)">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Standard Loaf -->
+        <article class="product-card" id="card-standard" data-category="bread">
+          <div class="product-img-wrap">
+            <img src="500.png" alt="Standard Loaf Fresh Bread" />
+            <span class="qty-badge" id="badge-standard">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Standard Loaf</h3>
+              <span class="price-tag">₦500</span>
+            </div>
+            <p>Soft, golden everyday loaf baked fresh each morning—ideal for quick meals, shops, and personal packs.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('standard', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-standard">0</strong>
+                <span id="sub-standard">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('standard', 1)">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Soft Bread Rolls -->
+        <article class="product-card" id="card-rolls" data-category="bread">
+          <div class="product-img-wrap">
+            <img src="400.png" alt="Soft Golden Bread Rolls" />
+            <span class="qty-badge" id="badge-rolls">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Soft Bread Rolls</h3>
+              <span class="price-tag">₦400</span>
+            </div>
+            <p>Pillowy, warm golden dinner and snack rolls—100% bromate-free and baked to melt-in-your-mouth perfection.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('rolls', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-rolls">0</strong>
+                <span id="sub-rolls">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('rolls', 1)">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Classic Egg Roll -->
+        <article class="product-card" id="card-eggroll" data-category="snack">
+          <div class="product-img-wrap">
+            <img src="egg roll 700.png" alt="Golden Crispy Egg Roll" />
+            <span class="qty-badge" id="badge-eggroll">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Classic Egg Roll</h3>
+              <span class="price-tag">₦700</span>
+            </div>
+            <p>Whole boiled egg wrapped in lightly sweetened, golden-fried dough—crispy outside and soft inside.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('eggroll', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-eggroll">0</strong>
+                <span id="sub-eggroll">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('eggroll', 1)">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Savory Fish Pie -->
+        <article class="product-card" id="card-fishpie" data-category="snack">
+          <div class="product-img-wrap">
+            <img src="fish pie 500.png" alt="Savory Spiced Fish Pie" />
+            <span class="qty-badge" id="badge-fishpie">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Savory Fish Pie</h3>
+              <span class="price-tag">₦500</span>
+            </div>
+            <p>Flaky, buttery pastry generously filled with richly seasoned mackerel fish filling, baked fresh daily.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('fishpie', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-fishpie">0</strong>
+                <span id="sub-fishpie">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('fishpie', 1)">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Rich Meat Pie -->
+        <article class="product-card" id="card-meatpie" data-category="snack">
+          <div class="product-img-wrap">
+            <img src="meat pie.png" alt="Richly Filled Nigerian Meat Pie" />
+            <span class="qty-badge" id="badge-meatpie">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Rich Meat Pie</h3>
+              <span class="price-tag">₦500</span>
+            </div>
+            <p>Tender, flaky crust packed with seasoned minced beef, diced potatoes, and carrots—fresh out of the oven.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('meatpie', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-meatpie">0</strong>
+                <span id="sub-meatpie">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('meatpie', 1)">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Sugar Doughnut -->
+        <article class="product-card" id="card-doughnut" data-category="snack">
+          <div class="product-img-wrap">
+            <img src="doughnut 400.png" alt="Fluffy Sugar-Dusted Doughnuts" />
+            <span class="qty-badge" id="badge-doughnut">0 in basket</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Sugar Doughnut</h3>
+              <span class="price-tag">₦400</span>
+            </div>
+            <p>Light, airy, golden-ring doughnuts coated in fine sugar crystals—a favorite treat for kids and adults.</p>
+            <div class="qty-control">
+              <button type="button" class="qty-btn minus" onclick="updateQty('doughnut', -1)">−</button>
+              <div class="qty-display">
+                <strong id="qty-doughnut">0</strong>
+                <span id="sub-doughnut">Tap + to add</span>
+              </div>
+              <button type="button" class="qty-btn" onclick="updateQty('doughnut', 1)">+</button>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -1207,7 +1411,7 @@
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- Bright Warm Footer -->
   <footer id="contact">
     <div class="container">
       <div class="footer-grid">
@@ -1243,7 +1447,7 @@
     </div>
   </footer>
 
-  <!-- Sticky Bottom Bar (Appears as soon as customer selects >= 1 item) -->
+  <!-- Bright Sticky Bottom Bar -->
   <div class="sticky-checkout-bar" id="stickyBar">
     <div class="sticky-bar-inner">
       <div class="sticky-summary">
@@ -1261,119 +1465,41 @@
 
   <script>
     const PRODUCTS = [
-      {
-        id: 'jumbo',
-        name: 'Jumbo Loaf',
-        category: 'bread',
-        price: 1500,
-        priceLabel: '₦1,500',
-        img: 'Jumbo%20Loaf%201500.jpg',
-        desc: 'Extra-large, ultra-soft 100% bromate-free family loaf baked golden brown for lasting freshness.'
-      },
-      {
-        id: 'family',
-        name: 'Family Loaf',
-        category: 'bread',
-        price: 1000,
-        priceLabel: '₦1,000',
-        img: '1000.png',
-        desc: 'Rich, fluffy, and satisfying daily table loaf—100% safe and bromate-free for breakfast and tea time.'
-      },
-      {
-        id: 'standard',
-        name: 'Standard Loaf',
-        category: 'bread',
-        price: 500,
-        priceLabel: '₦500',
-        img: '500.png',
-        desc: 'Soft, golden everyday loaf baked fresh each morning—ideal for quick meals, shops, and personal packs.'
-      },
-      {
-        id: 'rolls',
-        name: 'Soft Bread Rolls',
-        category: 'bread',
-        price: 400,
-        priceLabel: '₦400',
-        img: '400.png',
-        desc: 'Pillowy, warm golden dinner and snack rolls—100% bromate-free and baked to melt-in-your-mouth perfection.'
-      },
-      {
-        id: 'eggroll',
-        name: 'Classic Egg Roll',
-        category: 'snack',
-        price: 700,
-        priceLabel: '₦700',
-        img: 'egg%20roll%20700.png',
-        desc: 'Whole boiled egg wrapped in lightly sweetened, golden-fried dough—crispy outside and soft inside.'
-      },
-      {
-        id: 'fishpie',
-        name: 'Savory Fish Pie',
-        category: 'snack',
-        price: 500,
-        priceLabel: '₦500',
-        img: 'fish%20pie%20500.png',
-        desc: 'Flaky, buttery pastry generously filled with richly seasoned mackerel fish filling, baked fresh daily.'
-      },
-      {
-        id: 'meatpie',
-        name: 'Rich Meat Pie',
-        category: 'snack',
-        price: 500,
-        priceLabel: '₦500',
-        img: 'meat%20pie.png',
-        desc: 'Tender, flaky crust packed with seasoned minced beef, diced potatoes, and carrots—fresh out of the oven.'
-      },
-      {
-        id: 'doughnut',
-        name: 'Sugar Doughnut',
-        category: 'snack',
-        price: 400,
-        priceLabel: '₦400',
-        img: 'doughnut%20400.png',
-        desc: 'Light, airy, golden-ring doughnuts coated in fine sugar crystals—a favorite treat for kids and adults.'
-      }
+      { id: 'jumbo', name: 'Jumbo Loaf', price: 1500 },
+      { id: 'family', name: 'Family Loaf', price: 1000 },
+      { id: 'standard', name: 'Standard Loaf', price: 500 },
+      { id: 'rolls', name: 'Soft Bread Rolls', price: 400 },
+      { id: 'eggroll', name: 'Classic Egg Roll', price: 700 },
+      { id: 'fishpie', name: 'Savory Fish Pie', price: 500 },
+      { id: 'meatpie', name: 'Rich Meat Pie', price: 500 },
+      { id: 'doughnut', name: 'Sugar Doughnut', price: 400 }
     ];
 
     const cart = {};
-    let currentFilter = 'all';
 
     function formatNaira(amount) {
       return '₦' + amount.toLocaleString('en-NG');
     }
 
-    function renderProducts() {
-      const grid = document.getElementById('productGrid');
-      grid.innerHTML = '';
-
+    function syncProductCards() {
       PRODUCTS.forEach(item => {
         const qty = cart[item.id] || 0;
-        const isHidden = currentFilter !== 'all' && item.category !== currentFilter;
+        const card = document.getElementById('card-' + item.id);
+        const badge = document.getElementById('badge-' + item.id);
+        const qtyEl = document.getElementById('qty-' + item.id);
+        const subEl = document.getElementById('sub-' + item.id);
 
-        const card = document.createElement('article');
-        card.className = `product-card${qty > 0 ? ' selected' : ''}${isHidden ? ' hidden' : ''}`;
-        card.innerHTML = `
-          <div class="product-img-wrap">
-            <img src="${item.img}" alt="${item.name}" />
-            <span class="qty-badge">${qty} in basket</span>
-          </div>
-          <div class="product-body">
-            <div class="product-top">
-              <h3>${item.name}</h3>
-              <span class="price-tag">${item.priceLabel}</span>
-            </div>
-            <p>${item.desc}</p>
-            <div class="qty-control">
-              <button type="button" class="qty-btn minus" aria-label="Decrease ${item.name}" onclick="updateQty('${item.id}', -1)">−</button>
-              <div class="qty-display">
-                <strong>${qty}</strong>
-                <span>${qty > 0 ? 'Subtotal: ' + formatNaira(qty * item.price) : 'Tap + to add'}</span>
-              </div>
-              <button type="button" class="qty-btn" aria-label="Increase ${item.name}" onclick="updateQty('${item.id}', 1)">+</button>
-            </div>
-          </div>
-        `;
-        grid.appendChild(card);
+        if (qty > 0) {
+          card.classList.add('selected');
+          badge.textContent = qty + ' in basket';
+          qtyEl.textContent = qty;
+          subEl.textContent = 'Subtotal: ' + formatNaira(qty * item.price);
+        } else {
+          card.classList.remove('selected');
+          badge.textContent = '0 in basket';
+          qtyEl.textContent = '0';
+          subEl.textContent = 'Tap + to add';
+        }
       });
     }
 
@@ -1384,7 +1510,7 @@
       } else {
         cart[id] = next;
       }
-      renderProducts();
+      syncProductCards();
       renderBasket();
     }
 
@@ -1392,7 +1518,7 @@
       for (const key in cart) {
         delete cart[key];
       }
-      renderProducts();
+      syncProductCards();
       renderBasket();
     }
 
@@ -1410,9 +1536,9 @@
           lines.push({
             id: item.id,
             name: item.name,
-            qty,
+            qty: qty,
             price: item.price,
-            lineTotal
+            lineTotal: lineTotal
           });
         }
       });
@@ -1425,15 +1551,14 @@
       const basketList = document.getElementById('basketList');
 
       document.getElementById('navCartCount').textContent = totalItems;
-      document.getElementById('summaryItemCount').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'}`;
+      document.getElementById('summaryItemCount').textContent = totalItems + ' item' + (totalItems === 1 ? '' : 's');
       document.getElementById('summarySubtotal').textContent = formatNaira(totalAmount);
       document.getElementById('summaryGrandTotal').textContent = formatNaira(totalAmount);
       document.getElementById('btnTotalLabel').textContent = formatNaira(totalAmount);
 
-      // Sticky bar update
       const stickyBar = document.getElementById('stickyBar');
       document.getElementById('stickyTotal').textContent = formatNaira(totalAmount);
-      document.getElementById('stickyCount').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'} selected`;
+      document.getElementById('stickyCount').textContent = totalItems + ' item' + (totalItems === 1 ? '' : 's') + ' selected';
       if (totalItems > 0) {
         stickyBar.classList.add('visible');
       } else {
@@ -1441,11 +1566,7 @@
       }
 
       if (lines.length === 0) {
-        basketList.innerHTML = `
-          <div class="basket-empty">
-            Your order basket is empty. Tap <strong>+</strong> on any bread or snack above to add items!
-          </div>
-        `;
+        basketList.innerHTML = '<div class="basket-empty">Your order basket is empty. Tap <strong>+</strong> on any bread or snack above to add items!</div>';
         return;
       }
 
@@ -1555,14 +1676,16 @@ Please share payment instructions to confirm this order.`
       btn.addEventListener('click', () => {
         document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        currentFilter = btn.getAttribute('data-filter');
-        renderProducts();
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.product-card').forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
       });
     });
-
-    // Initial Render
-    renderProducts();
-    renderBasket();
   </script>
 </body>
 </html>
