@@ -3,48 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NUS Bread by Natty Baker | Fresh Bromate-Free Bread & Pastries in Ogun State</title>
-  <meta name="description" content="Freshly baked 100% bromate-free bread loaves, doughnuts, egg rolls, fish pies, and meat pies at No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria. Order directly on WhatsApp!" />
+  <title>NUS Bread by Natty Baker | Fresh Bromate-Free Bread &amp; Pastries at No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria</title>
+  <meta name="description" content="Freshly baked 100% bromate-free bread loaves, doughnuts, egg rolls, fish pies, and meat pies at No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria. Type or tap your quantities, see your total, and order directly on WhatsApp." />
   <meta name="google-site-verification" content="LD85KroSO_5PPZo-Odgk4eFQdnrVx4Neh35w7ciVKOw" />
-  <meta property="og:site_name" content="NUS Bread by Natty Baker" />
-  <meta property="og:title" content="NUS Bread by Natty Baker | Fresh Bromate-Free Bread & Pastries" />
-  <meta property="og:description" content="Freshly baked 100% bromate-free bread loaves, doughnuts, egg rolls, fish pies & meat pies at No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria." />
+  <meta property="og:title" content="NUS Bread by Natty Baker | Fresh Bromate-Free Bread &amp; Pastries" />
+  <meta property="og:description" content="Freshly baked 100% bromate-free bread loaves, doughnuts, egg rolls, fish pies &amp; meat pies at No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria. Order directly on WhatsApp!" />
   <meta property="og:image" content="https://feedbackhgslimited-coder.github.io/nus-bread-natty-baker/1000.png" />
   <meta property="og:url" content="https://feedbackhgslimited-coder.github.io/nus-bread-natty-baker/" />
-  <link rel="icon" type="image/png" href="1000.png" />
   <style>
     :root {
-      --bg-page: #FFFDF8;
-      --bg-cream: #FFF6E5;
-      --bg-card: #FFFFFF;
-      --gold-primary: #F59E0B;
-      --gold-dark: #D97706;
-      --gold-light: #FEF3C7;
-      --text-dark: #29180B;
-      --text-muted: #6B4F3A;
-      --green-wa: #16A34A;
-      --green-wa-hover: #15803D;
-      --border-warm: #FDE68A;
-      --shadow-soft: 0 10px 28px rgba(180, 110, 20, 0.08);
+      --bg: #ffffff;
+      --cream: #fff9eb;
+      --cream-soft: #fffdf8;
+      --amber: #f59e0b;
+      --amber-bright: #ffb703;
+      --orange: #ea580c;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --border: #fde68a;
+      --green: #16a34a;
+      --green-dark: #15803d;
+      --shadow: 0 12px 30px rgba(245, 158, 11, 0.14);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-dark);
+      background: var(--bg);
+      color: var(--ink);
       line-height: 1.55;
-      padding-bottom: 84px;
+      padding-bottom: 92px;
+      overflow-x: hidden;
     }
 
-    /* Top Sunlit Bar */
-    .top-strip {
-      background: linear-gradient(90deg, #F59E0B, #FBBF24, #F59E0B);
-      color: #29180B;
+    /* Top Announcement Strip */
+    .top-bar {
+      background: linear-gradient(90deg, #ffb703, #fb8500);
+      color: #1c1917;
       text-align: center;
       font-size: 0.85rem;
       font-weight: 700;
-      padding: 8px 16px;
+      padding: 9px 14px;
     }
 
     /* Sticky Header */
@@ -52,9 +51,9 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(255, 253, 248, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-warm);
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #fef3c7;
     }
     .nav-wrap {
       max-width: 1180px;
@@ -64,255 +63,380 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
+      flex-wrap: wrap;
     }
     .brand {
       display: flex;
       align-items: center;
       gap: 10px;
       text-decoration: none;
-      color: var(--text-dark);
+      color: var(--ink);
     }
     .brand-badge {
       width: 42px;
       height: 42px;
       border-radius: 12px;
-      background: linear-gradient(135deg, #F59E0B, #D97706);
+      background: linear-gradient(135deg, #ffb703, #fb8500);
       color: #fff;
       font-weight: 900;
-      font-size: 1.05rem;
+      font-size: 1.15rem;
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25);
+      box-shadow: 0 6px 14px rgba(251, 133, 0, 0.3);
     }
-    .brand-text strong { display: block; font-size: 1.1rem; line-height: 1.15; }
-    .brand-text span { font-size: 0.78rem; color: var(--gold-dark); font-weight: 700; }
-    .nav-links { display: flex; gap: 20px; align-items: center; }
-    .nav-links a {
+    .brand-title { font-weight: 900; font-size: 1.1rem; line-height: 1.15; }
+    .brand-sub { font-size: 0.72rem; font-weight: 700; color: var(--orange); letter-spacing: 0.04em; text-transform: uppercase; }
+    nav.links { display: flex; gap: 18px; align-items: center; }
+    nav.links a {
       text-decoration: none;
-      color: var(--text-muted);
-      font-weight: 600;
+      color: var(--muted);
+      font-weight: 700;
       font-size: 0.92rem;
     }
-    .nav-links a:hover { color: var(--gold-dark); }
-    .btn-header {
-      background: var(--green-wa);
-      color: #fff;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.88rem;
-      padding: 10px 16px;
+    nav.links a:hover { color: var(--orange); }
+    .nav-cta {
+      background: #fffbeb;
+      border: 2px solid #fbbf24;
+      color: var(--ink);
+      padding: 8px 14px;
       border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.22);
     }
-    .btn-header:hover { background: var(--green-wa-hover); }
+    .nav-cta span.pill {
+      background: var(--orange);
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+    }
 
-    /* Hero + Moving Showcase Reel */
-    .hero {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 36px 20px 32px;
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 32px;
-      align-items: center;
+    /* Interactive 3D Curved Motion Stage (Inspired by Reference Video) */
+    .motion-hero {
+      position: relative;
+      background: radial-gradient(circle at 50% 35%, #fffdf7 0%, #fff6df 60%, #ffedd5 100%);
+      border-bottom: 1px solid #fde68a;
+      padding: 36px 0 42px;
+      overflow: hidden;
     }
-    .pill-tag {
+    .hero-top-copy {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px;
+      text-align: center;
+      position: relative;
+      z-index: 5;
+    }
+    .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: var(--gold-light);
-      color: var(--gold-dark);
+      background: #ffffff;
+      border: 1px solid #fcd34d;
+      color: #b45309;
       font-weight: 800;
       font-size: 0.8rem;
       padding: 6px 14px;
       border-radius: 999px;
       margin-bottom: 14px;
-      border: 1px solid var(--border-warm);
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.12);
     }
-    .hero h1 {
-      font-size: clamp(2rem, 3.8vw, 3rem);
-      line-height: 1.15;
-      margin-bottom: 14px;
-      color: var(--text-dark);
+    .hero-top-copy h1 {
+      font-size: clamp(2rem, 4.4vw, 3.25rem);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      color: #1c1917;
     }
-    .hero h1 span { color: var(--gold-dark); }
-    .hero p {
-      font-size: 1.03rem;
-      color: var(--text-muted);
-      margin-bottom: 22px;
-      max-width: 560px;
+    .hero-top-copy h1 span {
+      color: var(--orange);
     }
-    .hero-actions {
+    .hero-top-copy p {
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 640px;
+      margin: 0 auto 18px;
+    }
+    .hero-btns {
       display: flex;
-      flex-wrap: wrap;
+      justify-content: center;
       gap: 12px;
-      margin-bottom: 22px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #F59E0B, #D97706);
-      color: #fff;
+      background: linear-gradient(135deg, #ffb703, #ea580c);
+      color: #ffffff;
       text-decoration: none;
       font-weight: 800;
-      padding: 14px 24px;
-      border-radius: 12px;
-      box-shadow: 0 8px 20px rgba(217, 119, 6, 0.25);
+      padding: 13px 24px;
+      border-radius: 14px;
+      box-shadow: 0 10px 22px rgba(234, 88, 12, 0.28);
+      font-size: 0.96rem;
+      border: none;
+      cursor: pointer;
     }
     .btn-secondary {
-      background: #fff;
-      color: var(--text-dark);
+      background: #ffffff;
+      color: var(--ink);
       text-decoration: none;
-      font-weight: 700;
-      padding: 14px 22px;
-      border-radius: 12px;
-      border: 2px solid var(--border-warm);
-    }
-    .trust-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--text-muted);
-    }
-    .trust-row span {
-      background: var(--bg-cream);
-      padding: 6px 12px;
-      border-radius: 8px;
-    }
-
-    /* Animated Vertical Showcase Reel */
-    .reel-box {
-      background: linear-gradient(180deg, #FFF6E5 0%, #FEF3C7 100%);
-      border: 2px solid var(--border-warm);
-      border-radius: 22px;
-      padding: 16px;
-      height: 410px;
-      overflow: hidden;
-      position: relative;
-      box-shadow: var(--shadow-soft);
-    }
-    .reel-badge {
-      position: absolute;
-      top: 12px;
-      right: 14px;
-      z-index: 5;
-      background: #29180B;
-      color: #FBBF24;
-      font-size: 0.75rem;
       font-weight: 800;
-      padding: 5px 12px;
-      border-radius: 999px;
-    }
-    .reel-track {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      animation: verticalGlide 18s linear infinite;
-    }
-    .reel-box:hover .reel-track,
-    .reel-box:active .reel-track {
-      animation-play-state: paused;
-    }
-    @keyframes verticalGlide {
-      0% { transform: translateY(0); }
-      100% { transform: translateY(-50%); }
-    }
-    .reel-item {
-      background: #fff;
+      padding: 13px 22px;
       border-radius: 14px;
-      padding: 10px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-      text-align: center;
+      border: 2px solid #fcd34d;
+      font-size: 0.96rem;
     }
-    .reel-item img {
-      width: 100%;
-      height: 112px;
-      object-fit: cover;
-      border-radius: 10px;
-      margin-bottom: 6px;
-      filter: brightness(1.05) saturate(1.08);
-    }
-    .reel-item strong { display: block; font-size: 0.88rem; color: var(--text-dark); }
-    .reel-item span { font-size: 0.82rem; font-weight: 800; color: var(--gold-dark); }
 
-    /* Horizontal Continuous Ticker */
-    .marquee-wrap {
-      background: var(--bg-cream);
-      border-top: 1px solid var(--border-warm);
-      border-bottom: 1px solid var(--border-warm);
-      overflow: hidden;
-      padding: 12px 0;
-      margin-bottom: 34px;
-    }
-    .marquee-track {
+    /* Kinetic Background Typography + Curved Ribbon Stage */
+    .stage-wrapper {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      margin-top: 8px;
       display: flex;
-      width: max-content;
-      gap: 36px;
-      animation: horizontalSlide 24s linear infinite;
-      font-weight: 800;
-      font-size: 0.92rem;
-      color: var(--text-dark);
+      align-items: center;
+      justify-content: center;
+      perspective: 1200px;
+      overflow: hidden;
+      user-select: none;
     }
-    .marquee-wrap:hover .marquee-track { animation-play-state: paused; }
-    @keyframes horizontalSlide {
-      0% { transform: translateX(0); }
+    .kinetic-bg-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18px 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .kinetic-row {
+      display: flex;
+      white-space: nowrap;
+      font-size: clamp(2.8rem, 7vw, 5.4rem);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: rgba(234, 88, 12, 0.09);
+      line-height: 1;
+    }
+    .kinetic-row.rtl { animation: bgSlideRTL 26s linear infinite; }
+    .kinetic-row.ltr { animation: bgSlideLTR 28s linear infinite; }
+    @keyframes bgSlideRTL {
+      0% { transform: translateX(0%); }
       100% { transform: translateX(-50%); }
     }
+    @keyframes bgSlideLTR {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0%); }
+    }
 
-    /* Section Containers */
+    .ribbon-track {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      z-index: 3;
+      transform-style: preserve-3d;
+    }
+    .ribbon-card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 210px;
+      background: #ffffff;
+      border-radius: 18px;
+      border: 2px solid #fde68a;
+      box-shadow: 0 18px 36px rgba(28, 25, 23, 0.16);
+      overflow: hidden;
+      cursor: pointer;
+      will-change: transform, opacity;
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .ribbon-card:hover {
+      border-color: #ea580c;
+      box-shadow: 0 24px 44px rgba(234, 88, 12, 0.28);
+    }
+    .ribbon-card-img-wrap {
+      position: relative;
+      width: 100%;
+      height: 148px;
+      background: #fffbeb;
+      overflow: hidden;
+    }
+    .ribbon-card-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(1.06) saturate(1.08);
+      display: block;
+    }
+    .ribbon-price-pill {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: linear-gradient(135deg, #ffb703, #ea580c);
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 0.92rem;
+      padding: 4px 11px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    }
+    .ribbon-card-body {
+      padding: 10px 12px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      background: #ffffff;
+    }
+    .ribbon-card-name {
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .ribbon-card-add {
+      background: #fff7ed;
+      color: var(--orange);
+      border: 1.5px solid #fdba74;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 4px 9px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    .stage-hint {
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #9a3412;
+      margin-top: 4px;
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      max-width: 1180px;
+      margin: 26px auto 0;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .trust-card {
+      background: #fffdf7;
+      border: 1.5px solid #fde68a;
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .trust-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: #fef3c7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .trust-card strong { display: block; font-size: 0.92rem; }
+    .trust-card span { font-size: 0.8rem; color: var(--muted); }
+
+    /* Main Container */
     .section {
       max-width: 1180px;
-      margin: 0 auto 48px;
+      margin: 46px auto;
       padding: 0 20px;
     }
     .section-head {
       text-align: center;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
     .section-head h2 {
       font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 900;
       margin-bottom: 6px;
     }
-    .section-head p { color: var(--text-muted); font-size: 0.98rem; }
+    .section-head p { color: var(--muted); max-width: 600px; margin: 0 auto; }
+
+    /* Filter Pills */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      background: #fffbeb;
+      border: 1.5px solid #fde68a;
+      color: var(--ink);
+      font-weight: 800;
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .filter-btn.active {
+      background: linear-gradient(135deg, #ffb703, #ea580c);
+      color: #ffffff;
+      border-color: transparent;
+    }
 
     /* Product Grid */
-    .grid {
+    .menu-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
       gap: 20px;
     }
-    .card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-warm);
-      border-radius: 18px;
+    .product-card {
+      background: #ffffff;
+      border: 1.5px solid #fde68a;
+      border-radius: 20px;
       overflow: hidden;
-      box-shadow: var(--shadow-soft);
+      box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       transition: transform 0.2s ease;
     }
-    .card:hover { transform: translateY(-3px); }
-    .card-img-wrap { position: relative; height: 185px; background: #FFF6E5; }
-    .card-img-wrap img {
+    .product-card:hover { transform: translateY(-4px); }
+    .product-card.hidden { display: none; }
+    .card-img-box {
+      position: relative;
+      height: 195px;
+      background: #fffbeb;
+      overflow: hidden;
+    }
+    .card-img-box img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       filter: brightness(1.05) saturate(1.08);
+      display: block;
     }
-    .cat-pill {
+    .cat-tag {
       position: absolute;
-      top: 10px;
-      left: 10px;
+      top: 12px;
+      left: 12px;
       background: rgba(255, 255, 255, 0.94);
-      color: var(--text-dark);
-      font-size: 0.74rem;
+      color: #9a3412;
       font-weight: 800;
+      font-size: 0.74rem;
       padding: 4px 10px;
       border-radius: 999px;
+      border: 1px solid #fed7aa;
     }
     .card-body {
       padding: 16px;
@@ -323,543 +447,547 @@
     .card-title-row {
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: baseline;
       gap: 8px;
       margin-bottom: 6px;
     }
-    .card-title-row h3 { font-size: 1.08rem; }
-    .price-tag {
-      background: var(--gold-light);
-      color: var(--gold-dark);
+    .card-title-row h3 { font-size: 1.08rem; font-weight: 900; }
+    .unit-price {
       font-weight: 900;
-      font-size: 0.95rem;
-      padding: 4px 10px;
-      border-radius: 8px;
+      color: var(--orange);
+      font-size: 1.05rem;
       white-space: nowrap;
     }
     .card-desc {
       font-size: 0.86rem;
-      color: var(--text-muted);
+      color: var(--muted);
       margin-bottom: 14px;
       flex: 1;
     }
 
-    /* Quantity Stepper */
+    /* Quantity Stepper + Editable Input */
     .qty-box {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: var(--bg-cream);
-      border: 1.5px solid var(--border-warm);
-      border-radius: 12px;
-      padding: 6px;
+      background: #fffbeb;
+      border: 1.5px solid #fcd34d;
+      border-radius: 14px;
+      padding: 6px 8px;
       gap: 8px;
     }
     .qty-btn {
       width: 40px;
       height: 40px;
+      border-radius: 11px;
       border: none;
-      border-radius: 10px;
-      background: var(--gold-primary);
-      color: #fff;
       font-size: 1.3rem;
       font-weight: 900;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
     }
-    .qty-btn.minus { background: #fff; color: var(--text-dark); border: 1px solid var(--border-warm); }
-    .qty-btn:active { transform: scale(0.95); }
+    .qty-btn.minus { background: #ffffff; color: var(--ink); border: 1.5px solid #fcd34d; }
+    .qty-btn.plus { background: linear-gradient(135deg, #ffb703, #ea580c); color: #ffffff; }
+    .qty-center {
+      flex: 1;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
     .qty-input {
       width: 68px;
       text-align: center;
-      font-size: 1.05rem;
-      font-weight: 800;
-      border: 1px solid var(--border-warm);
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1.5px solid #fcd34d;
       border-radius: 8px;
-      padding: 7px 4px;
-      background: #fff;
-      color: var(--text-dark);
+      padding: 3px 4px;
+    }
+    .item-sub {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #b45309;
+      margin-top: 2px;
     }
 
-    /* Checkout Box */
+    /* Order Summary & Checkout */
     .checkout-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1.1fr 1fr;
       gap: 24px;
-      background: #fff;
-      border: 2px solid var(--border-warm);
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .checkout-grid { grid-template-columns: 1fr; }
+    }
+    .panel {
+      background: #ffffff;
+      border: 1.5px solid #fde68a;
       border-radius: 22px;
-      padding: 26px;
-      box-shadow: var(--shadow-soft);
+      padding: 22px;
+      box-shadow: var(--shadow);
     }
-    .summary-panel {
-      background: var(--bg-cream);
-      border-radius: 16px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .summary-header {
+    .panel-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #fef3c7;
     }
-    .btn-clear {
-      background: #fff;
-      border: 1px solid var(--border-warm);
-      color: var(--text-muted);
-      font-weight: 700;
-      font-size: 0.8rem;
+    .panel-head h3 { font-size: 1.18rem; font-weight: 900; }
+    .clear-btn {
+      background: #fff7ed;
+      color: #c2410c;
+      border: 1px solid #fdba74;
       padding: 5px 12px;
-      border-radius: 8px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.8rem;
       cursor: pointer;
     }
-    .basket-list {
-      min-height: 110px;
-      margin-bottom: 16px;
-    }
-    .empty-msg {
-      border: 1.5px dashed #F59E0B;
-      border-radius: 12px;
+    .basket-empty {
+      background: #fffbeb;
+      border: 1.5px dashed #fcd34d;
+      border-radius: 14px;
       padding: 20px;
       text-align: center;
-      color: var(--text-muted);
+      color: #92400e;
+      font-weight: 700;
       font-size: 0.92rem;
-      background: rgba(255,255,255,0.6);
     }
     .basket-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 8px 0;
-      border-bottom: 1px solid var(--border-warm);
-      font-size: 0.94rem;
+      padding: 10px 0;
+      border-bottom: 1px solid #fef3c7;
+      gap: 10px;
     }
+    .basket-row strong { display: block; font-size: 0.95rem; }
+    .basket-row small { color: var(--muted); font-size: 0.8rem; }
+    .basket-row-price { font-weight: 900; color: var(--orange); font-size: 0.98rem; }
     .totals-box {
-      border-top: 2px solid var(--border-warm);
-      padding-top: 12px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 2px solid #fde68a;
     }
     .total-line {
       display: flex;
       justify-content: space-between;
-      margin-bottom: 6px;
-      font-weight: 700;
+      margin-bottom: 8px;
+      font-size: 0.95rem;
     }
     .grand-total {
       display: flex;
       justify-content: space-between;
-      font-size: 1.25rem;
+      align-items: center;
+      font-size: 1.28rem;
       font-weight: 900;
-      color: var(--green-wa);
+      color: var(--ink);
       margin-top: 8px;
     }
+    .grand-total span:last-child { color: var(--green); }
+    .how-note {
+      margin-top: 14px;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      color: #166534;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+    }
 
-    /* Form Fields */
+    /* Form */
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
     }
-    .form-group { margin-bottom: 12px; }
-    .form-group.full { grid-column: 1 / -1; }
-    .form-group label {
+    @media (max-width: 540px) {
+      .form-grid { grid-template-columns: 1fr; }
+    }
+    .field { margin-bottom: 12px; }
+    .field label {
       display: block;
+      font-weight: 800;
       font-size: 0.84rem;
-      font-weight: 700;
       margin-bottom: 5px;
     }
-    .form-group input,
-    .form-group select {
+    .field input, .field select, .field textarea {
       width: 100%;
       padding: 11px 12px;
-      border: 1.5px solid var(--border-warm);
-      border-radius: 10px;
-      font-size: 0.94rem;
-      background: #FFFDF8;
-      color: var(--text-dark);
-    }
-    .btn-wa-submit {
-      width: 100%;
-      background: var(--green-wa);
-      color: #fff;
-      border: none;
       border-radius: 12px;
-      padding: 15px;
-      font-size: 1rem;
-      font-weight: 800;
-      cursor: pointer;
-      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
-      margin-top: 6px;
+      border: 1.5px solid #fde68a;
+      background: #fffdf8;
+      font-size: 0.92rem;
+      color: var(--ink);
+      font-family: inherit;
     }
-    .btn-wa-submit:hover { background: var(--green-wa-hover); }
+    .wa-submit {
+      width: 100%;
+      background: linear-gradient(135deg, #22c55e, #15803d);
+      color: #ffffff;
+      border: none;
+      padding: 15px 18px;
+      border-radius: 14px;
+      font-weight: 900;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(22, 163, 74, 0.25);
+      margin-top: 4px;
+    }
+    .email-submit {
+      width: 100%;
+      background: #fffbeb;
+      color: var(--ink);
+      border: 1.5px solid #fcd34d;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      margin-top: 10px;
+    }
 
     /* Location & Footer */
     .location-card {
-      background: var(--bg-cream);
-      border: 1.5px solid var(--border-warm);
-      border-radius: 18px;
-      padding: 24px;
+      background: linear-gradient(135deg, #fffbeb, #ffedd5);
+      border: 1.5px solid #fcd34d;
+      border-radius: 22px;
+      padding: 26px;
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
+      gap: 20px;
+      flex-wrap: wrap;
     }
     footer {
-      background: #FFF6E5;
-      border-top: 1px solid var(--border-warm);
+      background: #fffbeb;
+      border-top: 1px solid #fde68a;
+      padding: 28px 20px;
       text-align: center;
-      padding: 26px 20px;
+      color: var(--muted);
       font-size: 0.88rem;
-      color: var(--text-muted);
     }
 
-    /* Sticky Bottom Basket Bar */
+    /* Sticky Bottom Checkout Bar */
     .sticky-bar {
       position: fixed;
       bottom: 0;
       left: 0;
       right: 0;
       z-index: 200;
-      background: #FFFFFF;
-      border-top: 2px solid var(--gold-primary);
-      box-shadow: 0 -6px 20px rgba(0,0,0,0.08);
-      padding: 10px 20px;
-      display: none;
-      align-items: center;
+      background: #ffffff;
+      border-top: 2px solid #fbbf24;
+      box-shadow: 0 -8px 24px rgba(28, 25, 23, 0.1);
+      padding: 10px 18px;
+      display: flex;
       justify-content: space-between;
+      align-items: center;
       gap: 12px;
     }
-    .sticky-bar.active { display: flex; }
-    .sticky-info strong { font-size: 1.05rem; color: var(--green-wa); }
-
-    @media (max-width: 840px) {
-      .hero { grid-template-columns: 1fr; }
-      .reel-box { height: 320px; }
-      .checkout-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+    .sticky-info strong { display: block; font-size: 1.05rem; color: var(--green); }
+    .sticky-info span { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+    .sticky-btn {
+      background: linear-gradient(135deg, #22c55e, #15803d);
+      color: #ffffff;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 900;
+      font-size: 0.92rem;
+      cursor: pointer;
+      white-space: nowrap;
     }
   </style>
 </head>
 <body>
 
-  <div class="top-strip">
-    100% Bromate-Free Fresh Bread &amp; Pastries &bull; Baked Fresh Daily in Ogun State, Nigeria
+  <div class="top-bar">
+    100% Bromate-Free Fresh Bread &amp; Pastries • Baked Daily at No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria • WhatsApp: 07042668443
   </div>
 
   <header>
     <div class="nav-wrap">
-      <a href="#" class="brand">
+      <a href="#top" class="brand">
         <div class="brand-badge">NB</div>
-        <div class="brand-text">
-          <strong>NUS Bread</strong>
-          <span>BY NATTY BAKER</span>
+        <div>
+          <div class="brand-title">NUS BREAD</div>
+          <div class="brand-sub">By Natty Baker</div>
         </div>
       </a>
-      <nav class="nav-links">
-        <a href="#menu">Select Products</a>
+      <nav class="links">
+        <a href="#menu">Menu</a>
         <a href="#checkout">Order Basket</a>
         <a href="#location">Location</a>
       </nav>
-      <a href="https://wa.me/2347042668443" target="_blank" rel="noopener" class="btn-header">
-        WhatsApp: 07042668443
-      </a>
+      <button type="button" class="nav-cta" onclick="document.getElementById('checkout').scrollIntoView({behavior:'smooth'})">
+        Basket <span class="pill" id="navCount">0</span>
+      </button>
     </div>
   </header>
 
-  <section class="hero">
-    <div>
-      <div class="pill-tag">100% Bromate-Free &bull; Fresh Out of the Oven</div>
-      <h1>Soft, Golden Loaves &amp; Crispy Snacks Baked <span>Fresh Every Morning</span></h1>
+  <!-- Hero With Curved Right-to-Left Motion Ribbon -->
+  <section class="motion-hero" id="top">
+    <div class="hero-top-copy">
+      <div class="eyebrow">Baked Fresh Daily • 100% Bromate-Free</div>
+      <h1>Soft, Golden Loaves &amp; <span>Crispy Daily Pastries</span></h1>
       <p>
-        Serving households, retail shops, and events from <strong>No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria</strong>. Pick your quantities below and send your itemized order directly to WhatsApp (<strong>07042668443</strong>).
+        Freshly baked at <strong>No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria</strong>.
+        Tap any moving item below or type your exact quantities to send your itemized invoice directly to WhatsApp (<strong>07042668443</strong>).
       </p>
-      <div class="hero-actions">
-        <a href="#menu" class="btn-primary">Start Selecting Items &darr;</a>
-        <a href="https://wa.me/2347042668443?text=Hello%20NUS%20Bread%20by%20Natty%20Baker!%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn-secondary">Chat on WhatsApp</a>
-      </div>
-      <div class="trust-row">
-        <span>&#10003; 100% Bromate-Free</span>
-        <span>&#10003; Daily Morning Batch</span>
-        <span>&#10003; Retail &amp; Bulk Supply</span>
+      <div class="hero-btns">
+        <a href="#menu" class="btn-primary">Select Bread &amp; Snacks</a>
+        <a href="https://wa.me/2347042668443?text=Hello%20NUS%20Bread%20by%20Natty%20Baker%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn-secondary">Chat on WhatsApp (07042668443)</a>
       </div>
     </div>
 
-    <!-- Animated Auto-Scrolling Showcase Reel -->
-    <div class="reel-box" title="Hover or tap to pause">
-      <div class="reel-badge">FRESH DAILY REEL</div>
-      <div class="reel-track">
-        <!-- First Set -->
-        <div class="reel-item">
-          <img src="Jumbo Loaf 1500.jpg" alt="Jumbo Loaf" />
-          <strong>Jumbo Loaf</strong>
-          <span>&#8358;1,500</span>
+    <!-- Curved 3D Right-to-Left Kinetic Stage -->
+    <div class="stage-wrapper" id="motionStage" aria-label="Moving Bread and Pastry Showcase">
+      <div class="kinetic-bg-text" aria-hidden="true">
+        <div class="kinetic-row rtl">FRESH IN MOTION • NUS BREAD BY NATTY BAKER • 100% BROMATE-FREE • FRESH IN MOTION • NUS BREAD BY NATTY BAKER • 100% BROMATE-FREE •&nbsp;</div>
+        <div class="kinetic-row ltr">JUMBO LOAF ₦1,500 • FAMILY LOAF ₦1,000 • EGG ROLL ₦700 • MEAT PIE ₦700 • FISH PIE ₦500 • DOUGHNUT ₦400 •&nbsp;</div>
+      </div>
+      <div class="ribbon-track" id="ribbonTrack"></div>
+    </div>
+    <div class="stage-hint">Tap any moving card to add +1 straight to your basket (pauses when you hover or touch)</div>
+
+    <div class="trust-strip">
+      <div class="trust-card">
+        <div class="trust-icon">🌾</div>
+        <div>
+          <strong>100% Bromate-Free</strong>
+          <span>Safe, wholesome baking for families</span>
         </div>
-        <div class="reel-item">
-          <img src="1000.png" alt="Family Loaf" />
-          <strong>Family Loaf</strong>
-          <span>&#8358;1,000</span>
+      </div>
+      <div class="trust-card">
+        <div class="trust-icon">🔥</div>
+        <div>
+          <strong>Hot Daily Batches</strong>
+          <span>Fresh morning &amp; afternoon oven runs</span>
         </div>
-        <div class="reel-item">
-          <img src="egg roll 700.png" alt="Classic Egg Roll" />
-          <strong>Classic Egg Roll</strong>
-          <span>&#8358;700</span>
+      </div>
+      <div class="trust-card">
+        <div class="trust-icon">📍</div>
+        <div>
+          <strong>Unity Estate, Ogun State</strong>
+          <span>No. 27, Gideon Bus Stop pickup &amp; delivery</span>
         </div>
-        <div class="reel-item">
-          <img src="meat pie.png" alt="Rich Meat Pie" />
-          <strong>Rich Meat Pie</strong>
-          <span>&#8358;700</span>
-        </div>
-        <div class="reel-item">
-          <img src="fish pie 500.png" alt="Savory Fish Pie" />
-          <strong>Savory Fish Pie</strong>
-          <span>&#8358;500</span>
-        </div>
-        <div class="reel-item">
-          <img src="500.png" alt="Standard Loaf" />
-          <strong>Standard Loaf</strong>
-          <span>&#8358;500</span>
-        </div>
-        <div class="reel-item">
-          <img src="400.png" alt="Soft Bread Rolls" />
-          <strong>Soft Bread Rolls</strong>
-          <span>&#8358;400</span>
-        </div>
-        <div class="reel-item">
-          <img src="doughnut 400.png" alt="Sugar Doughnut" />
-          <strong>Sugar Doughnut</strong>
-          <span>&#8358;400</span>
-        </div>
-        <!-- Duplicate Set for Seamless Loop -->
-        <div class="reel-item">
-          <img src="Jumbo Loaf 1500.jpg" alt="Jumbo Loaf" />
-          <strong>Jumbo Loaf</strong>
-          <span>&#8358;1,500</span>
-        </div>
-        <div class="reel-item">
-          <img src="1000.png" alt="Family Loaf" />
-          <strong>Family Loaf</strong>
-          <span>&#8358;1,000</span>
-        </div>
-        <div class="reel-item">
-          <img src="egg roll 700.png" alt="Classic Egg Roll" />
-          <strong>Classic Egg Roll</strong>
-          <span>&#8358;700</span>
-        </div>
-        <div class="reel-item">
-          <img src="meat pie.png" alt="Rich Meat Pie" />
-          <strong>Rich Meat Pie</strong>
-          <span>&#8358;700</span>
-        </div>
-        <div class="reel-item">
-          <img src="fish pie 500.png" alt="Savory Fish Pie" />
-          <strong>Savory Fish Pie</strong>
-          <span>&#8358;500</span>
-        </div>
-        <div class="reel-item">
-          <img src="500.png" alt="Standard Loaf" />
-          <strong>Standard Loaf</strong>
-          <span>&#8358;500</span>
-        </div>
-        <div class="reel-item">
-          <img src="400.png" alt="Soft Bread Rolls" />
-          <strong>Soft Bread Rolls</strong>
-          <span>&#8358;400</span>
-        </div>
-        <div class="reel-item">
-          <img src="doughnut 400.png" alt="Sugar Doughnut" />
-          <strong>Sugar Doughnut</strong>
-          <span>&#8358;400</span>
+      </div>
+      <div class="trust-card">
+        <div class="trust-icon">💬</div>
+        <div>
+          <strong>1-Tap WhatsApp Invoice</strong>
+          <span>Auto-calculated bill sent to 07042668443</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Continuous Ticker Strip -->
-  <div class="marquee-wrap">
-    <div class="marquee-track">
-      <span>&#127838; Jumbo Loaf &#8358;1,500</span>
-      <span>&#127838; Family Loaf &#8358;1,000</span>
-      <span>&#129360; Rich Meat Pie &#8358;700</span>
-      <span>&#129370; Classic Egg Roll &#8358;700</span>
-      <span>&#128031; Savory Fish Pie &#8358;500</span>
-      <span>&#127838; Standard Loaf &#8358;500</span>
-      <span>&#127849; Sugar Doughnut &#8358;400</span>
-      <span>&#129366; Soft Bread Rolls &#8358;400</span>
-      <span>&#127838; Jumbo Loaf &#8358;1,500</span>
-      <span>&#127838; Family Loaf &#8358;1,000</span>
-      <span>&#129360; Rich Meat Pie &#8358;700</span>
-      <span>&#129370; Classic Egg Roll &#8358;700</span>
-      <span>&#128031; Savory Fish Pie &#8358;500</span>
-      <span>&#127838; Standard Loaf &#8358;500</span>
-      <span>&#127849; Sugar Doughnut &#8358;400</span>
-      <span>&#129366; Soft Bread Rolls &#8358;400</span>
-    </div>
-  </div>
-
-  <!-- Product Selection Grid -->
+  <!-- Full Product Menu -->
   <section class="section" id="menu">
     <div class="section-head">
-      <h2>Select Your Fresh Bread &amp; Snacks</h2>
-      <p>Tap <strong>+</strong> or type the exact quantity you want in any box below—your bill updates automatically.</p>
+      <h2>Select Your Bread &amp; Snacks</h2>
+      <p>Tap <strong>+</strong> / <strong>&minus;</strong> or type any exact number directly into the quantity box.</p>
     </div>
 
-    <div class="grid">
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Fresh Bread</span>
-          <img src="Jumbo Loaf 1500.jpg" alt="Jumbo Loaf" />
+    <div class="filters">
+      <button type="button" class="filter-btn active" onclick="filterMenu('all', this)">All Items (8)</button>
+      <button type="button" class="filter-btn" onclick="filterMenu('bread', this)">Fresh Bread (4)</button>
+      <button type="button" class="filter-btn" onclick="filterMenu('snack', this)">Daily Snacks (4)</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- 1. Jumbo Loaf -->
+      <article class="product-card" data-category="bread">
+        <div class="card-img-box">
+          <span class="cat-tag">Fresh Bread</span>
+          <img src="Jumbo Loaf 1500.jpg" alt="Jumbo Loaf ₦1,500" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Jumbo Loaf</h3>
-            <span class="price-tag">&#8358;1,500</span>
+            <span class="unit-price">₦1,500</span>
           </div>
           <p class="card-desc">Extra-large, ultra-soft 100% bromate-free family loaf baked golden brown for lasting freshness.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_jumbo', -1)">&minus;</button>
-            <input type="number" id="qty_jumbo" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_jumbo', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('jumbo', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-jumbo" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Jumbo Loaf quantity" />
+              <div class="item-sub" id="sub-jumbo">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('jumbo', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Fresh Bread</span>
-          <img src="1000.png" alt="Family Loaf" />
+      <!-- 2. Family Loaf -->
+      <article class="product-card" data-category="bread">
+        <div class="card-img-box">
+          <span class="cat-tag">Fresh Bread</span>
+          <img src="1000.png" alt="Family Loaf ₦1,000" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Family Loaf</h3>
-            <span class="price-tag">&#8358;1,000</span>
+            <span class="unit-price">₦1,000</span>
           </div>
-          <p class="card-desc">Rich, fluffy, and satisfying daily table loaf&mdash;100% safe and bromate-free for breakfast and tea time.</p>
+          <p class="card-desc">Rich, fluffy, and satisfying daily table loaf—100% safe and bromate-free for breakfast and tea time.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_family', -1)">&minus;</button>
-            <input type="number" id="qty_family" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_family', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('family', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-family" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Family Loaf quantity" />
+              <div class="item-sub" id="sub-family">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('family', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Fresh Bread</span>
-          <img src="500.png" alt="Standard Loaf" />
+      <!-- 3. Standard Loaf -->
+      <article class="product-card" data-category="bread">
+        <div class="card-img-box">
+          <span class="cat-tag">Fresh Bread</span>
+          <img src="500.png" alt="Standard Loaf ₦500" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Standard Loaf</h3>
-            <span class="price-tag">&#8358;500</span>
+            <span class="unit-price">₦500</span>
           </div>
-          <p class="card-desc">Soft, golden everyday loaf baked fresh each morning&mdash;ideal for quick meals, shops, and personal packs.</p>
+          <p class="card-desc">Soft, golden everyday loaf baked fresh each morning—ideal for quick meals, shops, and personal packs.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_standard', -1)">&minus;</button>
-            <input type="number" id="qty_standard" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_standard', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('standard', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-standard" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Standard Loaf quantity" />
+              <div class="item-sub" id="sub-standard">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('standard', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Fresh Bread</span>
-          <img src="400.png" alt="Soft Bread Rolls" />
+      <!-- 4. Soft Bread Rolls -->
+      <article class="product-card" data-category="bread">
+        <div class="card-img-box">
+          <span class="cat-tag">Fresh Bread</span>
+          <img src="400.png" alt="Soft Bread Rolls ₦400" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Soft Bread Rolls</h3>
-            <span class="price-tag">&#8358;400</span>
+            <span class="unit-price">₦400</span>
           </div>
-          <p class="card-desc">Pillowy, warm golden dinner and snack rolls&mdash;100% bromate-free and baked to melt-in-your-mouth perfection.</p>
+          <p class="card-desc">Pillowy, warm golden dinner and snack rolls—100% bromate-free and baked to melt-in-your-mouth perfection.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_rolls', -1)">&minus;</button>
-            <input type="number" id="qty_rolls" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_rolls', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('rolls', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-rolls" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Soft Bread Rolls quantity" />
+              <div class="item-sub" id="sub-rolls">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('rolls', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Snack</span>
-          <img src="egg roll 700.png" alt="Classic Egg Roll" />
+      <!-- 5. Classic Egg Roll -->
+      <article class="product-card" data-category="snack">
+        <div class="card-img-box">
+          <span class="cat-tag">Daily Snack</span>
+          <img src="egg roll 700.png" alt="Classic Egg Roll ₦700" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Classic Egg Roll</h3>
-            <span class="price-tag">&#8358;700</span>
+            <span class="unit-price">₦700</span>
           </div>
-          <p class="card-desc">Whole boiled egg wrapped in lightly sweetened, golden-fried dough&mdash;crispy outside and soft inside.</p>
+          <p class="card-desc">Whole boiled egg wrapped in lightly sweetened, golden-fried dough—crispy outside and soft inside.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_eggroll', -1)">&minus;</button>
-            <input type="number" id="qty_eggroll" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_eggroll', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('eggroll', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-eggroll" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Classic Egg Roll quantity" />
+              <div class="item-sub" id="sub-eggroll">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('eggroll', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Snack</span>
-          <img src="fish pie 500.png" alt="Savory Fish Pie" />
+      <!-- 6. Savory Fish Pie -->
+      <article class="product-card" data-category="snack">
+        <div class="card-img-box">
+          <span class="cat-tag">Daily Snack</span>
+          <img src="fish pie 500.png" alt="Savory Fish Pie ₦500" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Savory Fish Pie</h3>
-            <span class="price-tag">&#8358;500</span>
+            <span class="unit-price">₦500</span>
           </div>
           <p class="card-desc">Flaky, buttery pastry generously filled with richly seasoned mackerel fish filling, baked fresh daily.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_fishpie', -1)">&minus;</button>
-            <input type="number" id="qty_fishpie" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_fishpie', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('fishpie', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-fishpie" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Savory Fish Pie quantity" />
+              <div class="item-sub" id="sub-fishpie">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('fishpie', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Snack</span>
-          <img src="meat pie.png" alt="Rich Meat Pie" />
+      <!-- 7. Rich Meat Pie -->
+      <article class="product-card" data-category="snack">
+        <div class="card-img-box">
+          <span class="cat-tag">Daily Snack</span>
+          <img src="meat pie.png" alt="Rich Meat Pie ₦700" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Rich Meat Pie</h3>
-            <span class="price-tag">&#8358;700</span>
+            <span class="unit-price">₦700</span>
           </div>
-          <p class="card-desc">Tender, flaky crust packed with seasoned minced beef, diced potatoes, and carrots&mdash;fresh out of the oven.</p>
+          <p class="card-desc">Tender, flaky crust packed with seasoned minced beef, diced potatoes, and carrots—fresh out of the oven.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_meatpie', -1)">&minus;</button>
-            <input type="number" id="qty_meatpie" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_meatpie', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('meatpie', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-meatpie" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Rich Meat Pie quantity" />
+              <div class="item-sub" id="sub-meatpie">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('meatpie', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
 
-      <div class="card">
-        <div class="card-img-wrap">
-          <span class="cat-pill">Snack</span>
-          <img src="doughnut 400.png" alt="Sugar Doughnut" />
+      <!-- 8. Sugar Doughnut -->
+      <article class="product-card" data-category="snack">
+        <div class="card-img-box">
+          <span class="cat-tag">Daily Snack</span>
+          <img src="doughnut 400.png" alt="Sugar Doughnut ₦400" />
         </div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>Sugar Doughnut</h3>
-            <span class="price-tag">&#8358;400</span>
+            <span class="unit-price">₦400</span>
           </div>
-          <p class="card-desc">Light, airy, golden-ring doughnuts coated in fine sugar crystals&mdash;a favorite treat for kids and adults.</p>
+          <p class="card-desc">Light, airy, golden-ring doughnuts coated in fine sugar crystals—a favorite treat for kids and adults.</p>
           <div class="qty-box">
-            <button type="button" class="qty-btn minus" onclick="stepQty('qty_doughnut', -1)">&minus;</button>
-            <input type="number" id="qty_doughnut" class="qty-input" value="0" min="0" inputmode="numeric" oninput="updateBasket()" onchange="updateBasket()" />
-            <button type="button" class="qty-btn" onclick="stepQty('qty_doughnut', 1)">+</button>
+            <button type="button" class="qty-btn minus" onclick="stepQty('doughnut', -1)">&minus;</button>
+            <div class="qty-center">
+              <input type="number" inputmode="numeric" min="0" value="0" id="qty-doughnut" class="qty-input" oninput="recalcOrder()" onchange="recalcOrder()" aria-label="Sugar Doughnut quantity" />
+              <div class="item-sub" id="sub-doughnut">Tap or type qty</div>
+            </div>
+            <button type="button" class="qty-btn plus" onclick="stepQty('doughnut', 1)">+</button>
           </div>
         </div>
-      </div>
+      </article>
     </div>
   </section>
 
@@ -867,65 +995,78 @@
   <section class="section" id="checkout">
     <div class="section-head">
       <h2>Your Order Summary &amp; Checkout</h2>
-      <p>Review your selected items and total bill below, then send directly to our WhatsApp (<strong>07042668443</strong>) for payment.</p>
+      <p>Review your selected items and total amount below, then send directly to our WhatsApp for payment confirmation.</p>
     </div>
 
     <div class="checkout-grid">
-      <div class="summary-panel">
-        <div>
-          <div class="summary-header">
-            <h3>Selected Items</h3>
-            <button type="button" class="btn-clear" onclick="clearAll()">Clear All</button>
-          </div>
-          <div id="basketList" class="basket-list">
-            <div class="empty-msg">Your order basket is empty. Tap <strong>+</strong> or type a quantity on any bread or snack above to add items!</div>
-          </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Selected Items</h3>
+          <button type="button" class="clear-btn" onclick="resetBasket()">Clear All</button>
         </div>
+
+        <div id="basketItems">
+          <div class="basket-empty">Your order basket is empty. Tap + or type a number on any bread or snack above to add items!</div>
+        </div>
+
         <div class="totals-box">
           <div class="total-line">
             <span>Total Items Selected:</span>
-            <span id="totalQtyDisplay">0 Items</span>
+            <strong id="totalCountText">0 Items</strong>
           </div>
           <div class="grand-total">
             <span>Total Amount to Pay:</span>
-            <span id="totalPriceDisplay">&#8358;0</span>
+            <span id="grandTotalText">₦0</span>
           </div>
+        </div>
+
+        <div class="how-note">
+          <strong>How Payment Works:</strong> Once you click <strong>"Send Order to WhatsApp for Payment"</strong>, your itemized list and total amount open directly in our WhatsApp chat (<strong>07042668443</strong>) where we share our bank transfer details and dispatch your fresh batch.
         </div>
       </div>
 
-      <div>
-        <h3 style="margin-bottom: 12px;">Customer &amp; Delivery Details</h3>
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Customer &amp; Delivery Details</h3>
+        </div>
         <div class="form-grid">
-          <div class="form-group">
-            <label for="custName">Your Full Name</label>
+          <div class="field">
+            <label for="custName">Your Full Name *</label>
             <input type="text" id="custName" placeholder="e.g. Sarah K." />
           </div>
-          <div class="form-group">
-            <label for="custPhone">Your Phone / WhatsApp</label>
+          <div class="field">
+            <label for="custPhone">Your Phone / WhatsApp *</label>
             <input type="tel" id="custPhone" placeholder="e.g. 08012345678" />
           </div>
-          <div class="form-group">
-            <label for="deliveryType">Pickup or Delivery</label>
-            <select id="deliveryType">
-              <option value="Pickup at No. 27, Unity Estate, Gideon Bus Stop">Pickup at No. 27, Unity Estate</option>
-              <option value="Delivery within Unity Estate / Gideon Bus Stop">Delivery (Unity Estate / Gideon Bus Stop)</option>
-              <option value="Delivery within Ogun State">Delivery (Other Ogun State Area)</option>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="fulfillment">Pickup or Delivery</label>
+            <select id="fulfillment">
+              <option value="Pickup at No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria">Pickup at No. 27, Unity Estate, Gideon Bus Stop</option>
+              <option value="Home / Shop Delivery (Ogun State / Environs)">Home / Shop Delivery</option>
             </select>
           </div>
-          <div class="form-group">
+          <div class="field">
             <label for="payMethod">Preferred Payment</label>
             <select id="payMethod">
               <option value="Bank Transfer (Confirm on WhatsApp)">Bank Transfer (Confirm on WhatsApp)</option>
-              <option value="Cash on Pickup / Delivery">Cash on Pickup / Delivery</option>
+              <option value="Cash on Pickup">Cash on Pickup</option>
             </select>
           </div>
-          <div class="form-group full">
-            <label for="custNote">Delivery Address / Special Note (Optional)</label>
-            <input type="text" id="custNote" placeholder="Enter your street/house number or preferred pickup time..." />
-          </div>
         </div>
-        <button type="button" id="waCheckoutBtn" class="btn-wa-submit" onclick="sendWhatsAppOrder()">
-          Send Order to WhatsApp for Payment (&#8358;0)
+
+        <div class="field">
+          <label for="custAddress">Delivery Address / Special Note (Optional)</label>
+          <textarea id="custAddress" rows="2" placeholder="Enter your street/house number if requesting delivery, or preferred pickup time..."></textarea>
+        </div>
+
+        <button type="button" class="wa-submit" onclick="sendWhatsAppOrder()">
+          Send Order to WhatsApp for Payment (<span id="btnTotalText">₦0</span>)
+        </button>
+        <button type="button" class="email-submit" onclick="sendEmailOrder()">
+          Send Order Copy via Email Instead
         </button>
       </div>
     </div>
@@ -935,140 +1076,276 @@
   <section class="section" id="location">
     <div class="location-card">
       <div>
-        <h3 style="margin-bottom: 6px;">Visit or Contact NUS Bread by Natty Baker</h3>
-        <p style="color: var(--text-muted); font-size: 0.95rem;">
-          <strong>Bakery Address:</strong> No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria<br />
-          <strong>Phone / WhatsApp:</strong> 07042668443 &bull; <strong>Email:</strong> sopurunnajiakpu@gmail.com
-        </p>
+        <div class="eyebrow" style="margin-bottom:8px;">Bakery Address &amp; Wholesale Inquiries</div>
+        <h3 style="font-size:1.35rem; font-weight:900; margin-bottom:4px;">No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria</h3>
+        <p style="color:var(--muted); font-size:0.94rem;">Open daily for retail loaves, warm snacks, event trays, and shop reseller supplies.</p>
       </div>
-      <a href="https://wa.me/2347042668443" target="_blank" rel="noopener" class="btn-header" style="padding: 13px 20px; font-size: 0.95rem;">
-        Order on WhatsApp Now
-      </a>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="https://wa.me/2347042668443" target="_blank" rel="noopener" class="btn-primary">WhatsApp: 07042668443</a>
+        <a href="tel:+2347042668443" class="btn-secondary">Call: 07042668443</a>
+      </div>
     </div>
   </section>
 
   <footer>
-    <strong>NUS Bread by Natty Baker</strong> &bull; No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria<br />
-    100% Bromate-Free Bread &amp; Fresh Pastries &bull; WhatsApp: 07042668443
+    <strong>NUS Bread by Natty Baker</strong> • No. 27, Unity Estate, Gideon Bus Stop, Ogun State, Nigeria • WhatsApp: 07042668443<br />
+    100% Bromate-Free Fresh Bread &amp; Daily Pastries
   </footer>
 
   <!-- Sticky Bottom Bar -->
-  <div id="stickyBar" class="sticky-bar">
+  <div class="sticky-bar">
     <div class="sticky-info">
-      <div style="font-size: 0.8rem; color: var(--text-muted); font-weight: 700;" id="stickyCount">0 items selected</div>
-      <strong id="stickyTotal">&#8358;0</strong>
+      <span id="stickyCount">0 items in basket</span>
+      <strong id="stickyTotal">₦0</strong>
     </div>
-    <a href="#checkout" class="btn-primary" style="padding: 10px 18px; font-size: 0.9rem;">Review &amp; Pay &rarr;</a>
+    <button type="button" class="sticky-btn" onclick="document.getElementById('checkout').scrollIntoView({behavior:'smooth'})">
+      Review &amp; Pay on WhatsApp &rarr;
+    </button>
   </div>
 
   <script>
-    var MENU_ITEMS = [
-      { id: "qty_jumbo", name: "Jumbo Loaf", price: 1500 },
-      { id: "qty_family", name: "Family Loaf", price: 1000 },
-      { id: "qty_standard", name: "Standard Loaf", price: 500 },
-      { id: "qty_rolls", name: "Soft Bread Rolls", price: 400 },
-      { id: "qty_eggroll", name: "Classic Egg Roll", price: 700 },
-      { id: "qty_fishpie", name: "Savory Fish Pie", price: 500 },
-      { id: "qty_meatpie", name: "Rich Meat Pie", price: 700 },
-      { id: "qty_doughnut", name: "Sugar Doughnut", price: 400 }
+    var PRODUCTS = [
+      { id: "jumbo", name: "Jumbo Loaf", price: 1500, img: "Jumbo Loaf 1500.jpg" },
+      { id: "family", name: "Family Loaf", price: 1000, img: "1000.png" },
+      { id: "standard", name: "Standard Loaf", price: 500, img: "500.png" },
+      { id: "rolls", name: "Soft Bread Rolls", price: 400, img: "400.png" },
+      { id: "eggroll", name: "Classic Egg Roll", price: 700, img: "egg roll 700.png" },
+      { id: "fishpie", name: "Savory Fish Pie", price: 500, img: "fish pie 500.png" },
+      { id: "meatpie", name: "Rich Meat Pie", price: 700, img: "meat pie.png" },
+      { id: "doughnut", name: "Sugar Doughnut", price: 400, img: "doughnut 400.png" }
     ];
 
-    function stepQty(inputId, delta) {
-      var el = document.getElementById(inputId);
-      if (!el) return;
-      var current = parseInt(el.value, 10);
-      if (isNaN(current)) current = 0;
-      var next = current + delta;
-      if (next < 0) next = 0;
-      el.value = next;
-      updateBasket();
+    function formatNaira(n) {
+      return "₦" + Number(n || 0).toLocaleString("en-NG");
     }
 
-    function updateBasket() {
-      var totalQty = 0;
-      var totalPrice = 0;
-      var rowsHtml = "";
+    function stepQty(id, delta) {
+      var input = document.getElementById("qty-" + id);
+      if (!input) return;
+      var current = parseInt(input.value, 10);
+      if (isNaN(current) || current < 0) current = 0;
+      var next = current + delta;
+      if (next < 0) next = 0;
+      input.value = next;
+      recalcOrder();
+    }
 
-      for (var i = 0; i < MENU_ITEMS.length; i++) {
-        var item = MENU_ITEMS[i];
-        var el = document.getElementById(item.id);
-        var qty = el ? parseInt(el.value, 10) : 0;
+    function resetBasket() {
+      for (var i = 0; i < PRODUCTS.length; i++) {
+        var input = document.getElementById("qty-" + PRODUCTS[i].id);
+        if (input) input.value = 0;
+      }
+      recalcOrder();
+    }
+
+    function filterMenu(cat, btn) {
+      var buttons = document.querySelectorAll(".filter-btn");
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove("active");
+      }
+      if (btn) btn.classList.add("active");
+
+      var cards = document.querySelectorAll(".product-card");
+      for (var j = 0; j < cards.length; j++) {
+        var c = cards[j].getAttribute("data-category");
+        if (cat === "all" || c === cat) {
+          cards[j].classList.remove("hidden");
+        } else {
+          cards[j].classList.add("hidden");
+        }
+      }
+    }
+
+    function recalcOrder() {
+      var totalItems = 0;
+      var grandTotal = 0;
+      var html = "";
+
+      for (var i = 0; i < PRODUCTS.length; i++) {
+        var p = PRODUCTS[i];
+        var input = document.getElementById("qty-" + p.id);
+        var subLabel = document.getElementById("sub-" + p.id);
+        var qty = input ? parseInt(input.value, 10) : 0;
         if (isNaN(qty) || qty < 0) qty = 0;
 
+        var lineTotal = qty * p.price;
+        totalItems += qty;
+        grandTotal += lineTotal;
+
+        if (subLabel) {
+          subLabel.textContent = qty > 0 ? ("Subtotal: " + formatNaira(lineTotal)) : "Tap or type qty";
+        }
+
         if (qty > 0) {
-          var sub = qty * item.price;
-          totalQty += qty;
-          totalPrice += sub;
-          rowsHtml += '<div class="basket-row"><span><strong>' + qty + 'x</strong> ' + item.name + ' (&#8358;' + item.price.toLocaleString() + ')</span><strong>&#8358;' + sub.toLocaleString() + '</strong></div>';
+          html += '<div class="basket-row">' +
+            '<div><strong>' + p.name + ' &times; ' + qty + '</strong><small>' + formatNaira(p.price) + ' each</small></div>' +
+            '<div class="basket-row-price">' + formatNaira(lineTotal) + '</div>' +
+          '</div>';
         }
       }
 
-      var listEl = document.getElementById("basketList");
-      if (totalQty === 0) {
-        listEl.innerHTML = '<div class="empty-msg">Your order basket is empty. Tap <strong>+</strong> or type a quantity on any bread or snack above to add items!</div>';
-      } else {
-        listEl.innerHTML = rowsHtml;
+      var basketBox = document.getElementById("basketItems");
+      if (basketBox) {
+        basketBox.innerHTML = html || '<div class="basket-empty">Your order basket is empty. Tap + or type a number on any bread or snack above to add items!</div>';
       }
 
-      document.getElementById("totalQtyDisplay").textContent = totalQty + (totalQty === 1 ? " Item" : " Items");
-      document.getElementById("totalPriceDisplay").innerHTML = "&#8358;" + totalPrice.toLocaleString();
-      document.getElementById("waCheckoutBtn").innerHTML = "Send Order to WhatsApp for Payment (&#8358;" + totalPrice.toLocaleString() + ")";
+      var formattedTotal = formatNaira(grandTotal);
+      var navCount = document.getElementById("navCount");
+      var totalCountText = document.getElementById("totalCountText");
+      var grandTotalText = document.getElementById("grandTotalText");
+      var btnTotalText = document.getElementById("btnTotalText");
+      var stickyCount = document.getElementById("stickyCount");
+      var stickyTotal = document.getElementById("stickyTotal");
 
-      var stickyBar = document.getElementById("stickyBar");
-      if (totalQty > 0) {
-        stickyBar.classList.add("active");
-        document.getElementById("stickyCount").textContent = totalQty + (totalQty === 1 ? " item selected" : " items selected");
-        document.getElementById("stickyTotal").innerHTML = "&#8358;" + totalPrice.toLocaleString();
-      } else {
-        stickyBar.classList.remove("active");
-      }
+      if (navCount) navCount.textContent = totalItems;
+      if (totalCountText) totalCountText.textContent = totalItems + (totalItems === 1 ? " Item" : " Items");
+      if (grandTotalText) grandTotalText.textContent = formattedTotal;
+      if (btnTotalText) btnTotalText.textContent = formattedTotal;
+      if (stickyCount) stickyCount.textContent = totalItems + (totalItems === 1 ? " item in basket" : " items in basket");
+      if (stickyTotal) stickyTotal.textContent = formattedTotal;
     }
 
-    function clearAll() {
-      for (var i = 0; i < MENU_ITEMS.length; i++) {
-        var el = document.getElementById(MENU_ITEMS[i].id);
-        if (el) el.value = 0;
+    function buildOrderSummary() {
+      var lines = [];
+      var totalItems = 0;
+      var grandTotal = 0;
+
+      for (var i = 0; i < PRODUCTS.length; i++) {
+        var p = PRODUCTS[i];
+        var input = document.getElementById("qty-" + p.id);
+        var qty = input ? parseInt(input.value, 10) : 0;
+        if (isNaN(qty) || qty < 0) qty = 0;
+        if (qty > 0) {
+          var sub = qty * p.price;
+          totalItems += qty;
+          grandTotal += sub;
+          lines.push("- " + p.name + " x " + qty + " = " + formatNaira(sub));
+        }
       }
-      updateBasket();
+
+      if (totalItems === 0) {
+        alert("Please select at least 1 bread or snack item before sending your order.");
+        return null;
+      }
+
+      var name = (document.getElementById("custName").value || "").trim() || "Customer";
+      var phone = (document.getElementById("custPhone").value || "").trim() || "Not provided";
+      var fulfillment = document.getElementById("fulfillment").value;
+      var payMethod = document.getElementById("payMethod").value;
+      var address = (document.getElementById("custAddress").value || "").trim();
+
+      var msg = "Hello NUS Bread by Natty Baker! I would like to place an order:\n\n" +
+        "*ORDER ITEMS:*\n" + lines.join("\n") + "\n\n" +
+        "*Total Items:* " + totalItems + "\n" +
+        "*TOTAL AMOUNT TO PAY:* " + formatNaira(grandTotal) + "\n\n" +
+        "*Customer Name:* " + name + "\n" +
+        "*Customer Phone:* " + phone + "\n" +
+        "*Option:* " + fulfillment + "\n" +
+        "*Payment Method:* " + payMethod +
+        (address ? "\n*Address / Note:* " + address : "") +
+        "\n\nPlease confirm availability and share payment details.";
+
+      return msg;
     }
 
     function sendWhatsAppOrder() {
-      var lines = [];
-      var totalPrice = 0;
-      for (var i = 0; i < MENU_ITEMS.length; i++) {
-        var item = MENU_ITEMS[i];
-        var el = document.getElementById(item.id);
-        var qty = el ? parseInt(el.value, 10) : 0;
-        if (!isNaN(qty) && qty > 0) {
-          var sub = qty * item.price;
-          totalPrice += sub;
-          lines.push("- " + qty + "x " + item.name + " = NGN " + sub.toLocaleString());
-        }
-      }
-
-      if (lines.length === 0) {
-        alert("Please select at least 1 bread or snack item before sending your order!");
-        return;
-      }
-
-      var name = document.getElementById("custName").value.trim() || "Customer";
-      var phone = document.getElementById("custPhone").value.trim() || "Not provided";
-      var delivery = document.getElementById("deliveryType").value;
-      var payment = document.getElementById("payMethod").value;
-      var note = document.getElementById("custNote").value.trim();
-
-      var msg = "Hello NUS Bread by Natty Baker! I would like to place an order:\n\n" +
-        lines.join("\n") +
-        "\n\nTotal Amount: NGN " + totalPrice.toLocaleString() +
-        "\nName: " + name +
-        "\nPhone: " + phone +
-        "\nMethod: " + delivery +
-        "\nPayment: " + payment +
-        (note ? "\nAddress/Note: " + note : "");
-
+      var msg = buildOrderSummary();
+      if (!msg) return;
       var url = "https://wa.me/2347042668443?text=" + encodeURIComponent(msg);
-      window.open(url, "_blank");
+      window.open(url, "_blank", "noopener");
     }
+
+    function sendEmailOrder() {
+      var msg = buildOrderSummary();
+      if (!msg) return;
+      var subject = encodeURIComponent("New Order - NUS Bread by Natty Baker");
+      var body = encodeURIComponent(msg.replace(/\*/g, ""));
+      window.location.href = "mailto:nusbreadnattybaker@gmail.com?subject=" + subject + "&body=" + body;
+    }
+
+    /* Curved Right-to-Left 3D Ribbon Animation (Inspired by Reference Video) */
+    (function initCurvedRibbon() {
+      var track = document.getElementById("ribbonTrack");
+      var stage = document.getElementById("motionStage");
+      if (!track || !stage) return;
+
+      var items = PRODUCTS.concat(PRODUCTS);
+      var cardEls = [];
+
+      for (var i = 0; i < items.length; i++) {
+        (function(item) {
+          var card = document.createElement("div");
+          card.className = "ribbon-card";
+          card.innerHTML =
+            '<div class="ribbon-card-img-wrap">' +
+              '<img src="' + item.img + '" alt="' + item.name + '" />' +
+              '<span class="ribbon-price-pill">' + formatNaira(item.price) + '</span>' +
+            '</div>' +
+            '<div class="ribbon-card-body">' +
+              '<span class="ribbon-card-name">' + item.name + '</span>' +
+              '<span class="ribbon-card-add">+ Add</span>' +
+            '</div>';
+          card.onclick = function() {
+            stepQty(item.id, 1);
+            var addBadge = card.querySelector(".ribbon-card-add");
+            if (addBadge) {
+              addBadge.textContent = "Added!";
+              setTimeout(function() { addBadge.textContent = "+ Add"; }, 700);
+            }
+          };
+          track.appendChild(card);
+          cardEls.push(card);
+        })(items[i]);
+      }
+
+      var offset = 0;
+      var paused = false;
+
+      stage.addEventListener("mouseenter", function() { paused = true; });
+      stage.addEventListener("mouseleave", function() { paused = false; });
+      stage.addEventListener("touchstart", function() { paused = true; }, { passive: true });
+      stage.addEventListener("touchend", function() {
+        setTimeout(function() { paused = false; }, 1200);
+      }, { passive: true });
+
+      function animate() {
+        var w = stage.offsetWidth || window.innerWidth;
+        var spacing = w < 640 ? 225 : 245;
+        var totalSpan = cardEls.length * spacing;
+
+        if (!paused) {
+          offset -= (w < 640 ? 0.95 : 1.15);
+          if (offset <= -totalSpan) offset += totalSpan;
+        }
+
+        for (var i = 0; i < cardEls.length; i++) {
+          var rawX = (i * spacing) + offset;
+          while (rawX < -totalSpan / 2) rawX += totalSpan;
+          while (rawX > totalSpan / 2) rawX -= totalSpan;
+
+          var norm = rawX / (w * 0.55);
+          if (norm > 1.5) norm = 1.5;
+          if (norm < -1.5) norm = -1.5;
+
+          var curveY = Math.pow(norm, 2) * (w < 640 ? 26 : 38);
+          var rotateZ = norm * 9;
+          var rotateY = -norm * 18;
+          var scale = 1.04 - Math.min(Math.abs(norm) * 0.14, 0.24);
+          var zIndex = Math.round(50 - Math.abs(norm) * 20);
+          var opacity = Math.abs(norm) > 1.28 ? 0 : 1;
+
+          cardEls[i].style.opacity = opacity;
+          cardEls[i].style.zIndex = zIndex;
+          cardEls[i].style.transform =
+            "translate3d(" + (rawX - 105) + "px, " + (curveY - 110) + "px, 0) " +
+            "rotateY(" + rotateY + "deg) rotateZ(" + rotateZ + "deg) scale(" + scale + ")";
+        }
+
+        requestAnimationFrame(animate);
+      }
+
+      requestAnimationFrame(animate);
+    })();
   </script>
 </body>
 </html>
